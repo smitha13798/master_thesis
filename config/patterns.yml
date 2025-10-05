@@ -1,0 +1,66 @@
+version: 0.1.0
+
+tables:
+  caption_markers:
+    - '(?i)^table\s+\d+'
+    - '(?i)^figure\s+\d+'
+  care_level_headers:
+    - '(?i)optimal care'
+    - '(?i)basic care'
+
+numbers_units:
+  range_mmol: '(\d+(?:\.\d+)?)\s*[\-–—]\s*(\d+(?:\.\d+)?)\s*(?:mmol\/?L)'
+  range_mgdl: '(\d+(?:\.\d+)?)\s*[\-–—]\s*(\d+(?:\.\d+)?)\s*(?:mg\/?dL)'
+  cmp_value_mmol: '(≤|>=|≥|<|>)\s*(\d+(?:\.\d+)?)\s*(?:mmol\/?L)'
+  cmp_value_percent: '(≤|>=|≥|<|>)\s*(\d+(?:\.\d+)?)\s*%'
+
+targets:
+  hba1c_line: '(?i)h\s*b\s*a\s*1\s*c'
+  smbg_postprandial: '(?i)(post\-?prandial|after\s*meal|pp)'
+  smbg_fasting: '(?i)(fasting|pre\-?prandial|before\s*breakfast)'
+  tir_cgm: '(?i)(time\s*in\s*range|tir|cgm)'
+
+diagnosis_keywords:
+  conditions: ['(?i)diabetes', '(?i)ifg', '(?i)igt', '(?i)normal']
+  tests: ['(?i)fpg', '(?i)2\s*h\s*ogtt', '(?i)1\s*h\s*ogtt', '(?i)hba1c']
+  authorities: ['(?i)who', '(?i)ada']
+
+populations:
+  - '(?i)elderly|older\s+adult'
+  - '(?i)newly\s*diagnosed'
+  - '(?i)obese|overweight'
+  - '(?i)renal|ckd|eGFR'
+  - '(?i)heart\s*failure|hf'
+  - '(?i)ascvd'
+  - '(?i)pregnan'
+
+interventions:
+  classes:
+    - '(?i)sglt\s*2\s*i|sglt2\s*inhibitor'
+    - '(?i)glp\s*\-?1\s*ra|glp\-?1\s*receptor\s*agonist'
+    - '(?i)insulin'
+    - '(?i)metformin'
+    - '(?i)acei|angiotensin\s*converting\s*enzyme'
+    - '(?i)arb|angiotensin\s*receptor\s*blocker'
+    - '(?i)beta\-?blocker'
+    - '(?i)mra|mineralocorticoid\s*receptor\s*antagonist'
+    - '(?i)finerenone'
+    - '(?i)statin'
+  monitoring:
+    - '(?i)cgm|continuous\s*glucose'
+    - '(?i)smbg|self\-monitored'
+    - '(?i)uacr|albumin'
+    - '(?i)eGFR'
+    - '(?i)ecg|echo|\bBNP\b'
+
+outcomes:
+  - '(?i)heart\s*failure|hf'
+  - '(?i)ckd|kidney'
+  - '(?i)mace|major\s*adverse'
+  - '(?i)cv\s*death|cardiovascular\s*death'
+  - '(?i)hospitalization'
+
+headings:
+  recommendation_block: '(?i)^recommendations?$'
+  chapter: '(?i)^chapter\s+\d+'
+  section: '(?i)^(introduction|screening|diagnosis|glycaemic\s*targets|non\-?insulin|insulin|cardio\-?renal)'

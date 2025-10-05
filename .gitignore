@@ -1,0 +1,42 @@
+@"
+# --- Python / venv ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+.env
+.env.* 
+*.env
+*.log
+
+# --- Editors / OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+*.ipynb
+
+# --- Project data & generated outputs ---
+data/
+!data/README.md
+outputs/
+!outputs/README.md
+logs/
+tmp/
+
+# --- Large binaries (keep out unless using LFS) ---
+*.pdf
+*.png
+*.jpg
+*.jpeg
+
+# --- Neo4j Desktop local files (if any) ---
+*.db
+*.dbf
+*.id
+"@ | Set-Content .gitignore -Encoding UTF8

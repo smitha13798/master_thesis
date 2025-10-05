@@ -1,0 +1,96 @@
+version: 0.1.0
+
+conditions:
+  Type 2 Diabetes:
+    aliases: ["T2DM", "Type II Diabetes", "Type 2 DM"]
+  ASCVD:
+    aliases: ["atherosclerotic cardiovascular disease"]
+  HF:
+    aliases: ["heart failure", "congestive heart failure"]
+  CKD:
+    aliases: ["chronic kidney disease", "kidney disease"]
+  MASLD:
+    aliases: ["metabolic dysfunction-associated steatotic liver disease", "fatty liver"]
+
+interventions:
+  SGLT2 inhibitor:
+    class: "SGLT2i"
+    aliases: ["SGLT2i", "SGLT-2 inhibitor", "empagliflozin", "dapagliflozin", "canagliflozin", "ertugliflozin"]
+  GLP-1 receptor agonist:
+    class: "GLP-1RA"
+    aliases: ["GLP1RA", "GLP-1RA", "semaglutide", "liraglutide", "dulaglutide", "exenatide", "tirzepatide"]
+  Metformin:
+    class: "Biguanide"
+    aliases: ["metformin hydrochloride"]
+  Insulin:
+    class: "Insulin"
+    aliases: ["basal insulin", "premix insulin", "bolus insulin"]
+  ACE inhibitor:
+    class: "ACEi"
+    aliases: ["ACEi", "angiotensin-converting enzyme inhibitor", "enalapril", "lisinopril", "ramipril"]
+  ARB:
+    class: "ARB"
+    aliases: ["angiotensin receptor blocker", "losartan", "valsartan", "olmesartan", "irbesartan"]
+  Beta-blocker:
+    class: "BetaBlocker"
+    aliases: ["beta blocker", "metoprolol", "bisoprolol", "carvedilol"]
+  Mineralocorticoid receptor antagonist:
+    class: "MRA"
+    aliases: ["non-steroidal MRA", "spironolactone", "eplerenone", "finerenone"]
+  Statin:
+    class: "Statin"
+    aliases: ["atorvastatin", "rosuvastatin", "simvastatin", "pravastatin"]
+
+tests_and_metrics:
+  HbA1c:
+    aliases: ["A1c", "glycated hemoglobin", "hba1c"]
+    units: ["%"]
+  FPG:
+    aliases: ["fasting plasma glucose", "fasting glucose"]
+    units: ["mmol/L", "mg/dL"]
+  2h OGTT:
+    aliases: ["2-hour OGTT", "2 h OGTT", "2h glucose", "OGTT 2h"]
+    units: ["mmol/L", "mg/dL"]
+  1h OGTT:
+    aliases: ["1-hour OGTT", "1 h OGTT", "1h glucose", "OGTT 1h"]
+    units: ["mmol/L", "mg/dL"]
+  SMBG Fasting:
+    aliases: ["fasting SMBG", "pre-prandial SMBG", "preprandial SMBG", "before breakfast"]
+    units: ["mmol/L", "mg/dL"]
+  SMBG Postprandial:
+    aliases: ["post-prandial SMBG", "postprandial", "after meal", "PP"]
+    units: ["mmol/L", "mg/dL"]
+  CGM Time-in-Range:
+    aliases: ["TIR", "time in range", "CGM TIR"]
+    units: ["%"]
+
+care_levels:
+  optimal:
+    name: "Optimal Care"
+    aliases: ["optimal", "optimum"]
+  basic:
+    name: "Basic Care"
+    aliases: ["basic"]
+
+units:
+  "%": ["percent", "pct"]
+  "mmol/L": ["mmoll", "mmol per L"]
+  "mg/dL": ["mgdl", "mg per dL"]
+
+populations:
+  Elderly:
+    aliases: ["older adult", "older people", "elder"]
+  Newly diagnosed:
+    aliases: ["newly-diagnosed", "at diagnosis"]
+  Obese:
+    aliases: ["obesity", "overweight"]
+
+outcomes:
+  HF hospitalization:
+    aliases: ["heart failure hospitalization"]
+  CKD progression:
+    aliases: ["kidney disease progression"]
+  MACE:
+    aliases: ["major adverse cardiovascular events"]
+  CV death:
+    aliases: ["cardiovascular death"]
