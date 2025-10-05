@@ -1,0 +1,58 @@
+col_1,Optimal Care,Basic Care
+Atherosclerotic Cardiovascular Disease (ASCVD),,
+"Screening/risk
+assessment","• History of ASCVD
+• High-risk assessment
+- Age plus 2 risk factors
+- CVD risk score",
+Management,"• Glycaemic control
+• Risk factor control
+• Blood pressure/lipid control
+• Consider aspirin
+• SGLT2i or GLP-1RA
+• Consider SGLT2i and GLP-1RA","• Glycaemic control
+• Risk factor control
+• Blood pressure/lipid control
+• Consider aspirin
+• SGLT2i*"
+Heart Failure (HF),,
+"Screening/risk
+assessment","• Symptoms
+• Hospitalisation for HF
+• ECG
+• Echocardiography
+• Risk score
+• Biomarkers
+- BNP / NT-proBNP","• Symptoms
+• Hospitalisation for HF
+• ECG
+• Risk score"
+Management,"• Glycaemic control
+• Risk factor control
+• Blood pressure/lipid control
+• ACEi or ARB
+• Beta-blockers
+• Metformin+SGLT2i
+• Consider adding a non-steroidal MRA
+• Consider adding GLP-1RA/tirzepatide
+in obese individuals","• Glycaemic control
+• Risk factor control
+• Blood pressure/lipid control
+• ACEi or ARB
+• Beta-blockers
+• Metformin+SGLT2i*
+• Consider adding a steroidal MRA"
+Chronic Kidney Disease (CKD),,
+"Screening/risk
+assessment","• eGFR
+• UACR",
+Management,"• Glycaemic control
+• Risk factor control
+• Blood pressure/lipid control
+• ACEi or ARB
+• SGLT2i
+• Consider adding semaglutide","• Glycaemic control
+• Risk factor control
+• Blood pressure/lipid control
+• ACEi or ARB
+• SGLT2i*"

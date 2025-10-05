@@ -1,0 +1,50 @@
+{"table_id": "tbl_10_1", "page_id": 10, "method": "pdfplumber.find_tables", "bbox": [-27.0, 793.0, 1217.5520000000001, 878.89], "csv": "tables\\table_10_1.csv"}
+{"table_id": "tbl_10_2", "page_id": 10, "method": "pdfplumber.extract_tables", "bbox": null, "csv": "tables\\table_10_2.csv"}
+{"table_id": "tbl_11_1", "page_id": 11, "method": "pdfplumber.find_tables", "bbox": [-622.276, 793.0, 622.276, 878.89], "csv": "tables\\table_11_1.csv"}
+{"table_id": "tbl_11_2", "page_id": 11, "method": "pdfplumber.extract_tables", "bbox": null, "csv": "tables\\table_11_2.csv"}
+{"table_id": "tbl_14_1", "page_id": 14, "method": "pdfplumber.find_tables", "bbox": [-27.0, 793.0, 1217.5520000000001, 878.89], "csv": "tables\\table_14_1.csv"}
+{"table_id": "tbl_14_2", "page_id": 14, "method": "pdfplumber.extract_tables", "bbox": null, "csv": "tables\\table_14_2.csv"}
+{"table_id": "tbl_15_1", "page_id": 15, "method": "pdfplumber.find_tables", "bbox": [-622.276, 793.0, 622.276, 878.89], "csv": "tables\\table_15_1.csv"}
+{"table_id": "tbl_15_2", "page_id": 15, "method": "pdfplumber.extract_tables", "bbox": null, "csv": "tables\\table_15_2.csv"}
+{"table_id": "tbl_16_1", "page_id": 16, "method": "pdfplumber.find_tables", "bbox": [54.44444444444444, 78.327, 540.7557499999999, 332.327], "csv": "tables\\table_16_1.csv"}
+{"table_id": "tbl_16_2", "page_id": 16, "method": "pdfplumber.find_tables", "bbox": [-27.0, 793.0, 1217.5520000000001, 878.89], "csv": "tables\\table_16_2.csv"}
+{"table_id": "tbl_16_3", "page_id": 16, "method": "pdfplumber.extract_tables", "bbox": null, "csv": "tables\\table_16_3.csv"}
+{"table_id": "tbl_16_4", "page_id": 16, "method": "pdfplumber.extract_tables", "bbox": null, "csv": "tables\\table_16_4.csv"}
+{"table_id": "tbl_17_1", "page_id": 17, "method": "pdfplumber.find_tables", "bbox": [-622.276, 793.0, 622.276, 878.89], "csv": "tables\\table_17_1.csv"}
+{"table_id": "tbl_17_2", "page_id": 17, "method": "pdfplumber.extract_tables", "bbox": null, "csv": "tables\\table_17_2.csv"}
+{"table_id": "tbl_19_1", "page_id": 19, "method": "pdfplumber.find_tables", "bbox": [54.77575, 84.54725000000002, 539.27575, 737.3079000000001], "csv": "tables\\table_19_1.csv"}
+{"table_id": "tbl_19_2", "page_id": 19, "method": "pdfplumber.find_tables", "bbox": [154.27579999999992, 114.65015, 530.2755307692306, 372.9821], "csv": "tables\\table_19_2.csv"}
+{"table_id": "tbl_19_3", "page_id": 19, "method": "pdfplumber.extract_tables", "bbox": null, "csv": "tables\\table_19_3.csv"}
+{"table_id": "tbl_19_4", "page_id": 19, "method": "pdfplumber.extract_tables", "bbox": null, "csv": "tables\\table_19_4.csv"}
+{"table_id": "tbl_22_1", "page_id": 22, "method": "pdfplumber.find_tables", "bbox": [54.641250000000035, 75.13785000000001, 540.9765957446808, 403.1177], "csv": "tables\\table_22_1.csv"}
+{"table_id": "tbl_22_2", "page_id": 22, "method": "pdfplumber.find_tables", "bbox": [54.641250000000035, 547.89785, 540.9765957446808, 740.3977500000001], "csv": "tables\\table_22_2.csv"}
+{"table_id": "tbl_22_3", "page_id": 22, "method": "pdfplumber.extract_tables", "bbox": null, "csv": "tables\\table_22_3.csv"}
+{"table_id": "tbl_22_4", "page_id": 22, "method": "pdfplumber.extract_tables", "bbox": null, "csv": "tables\\table_22_4.csv"}
+{"table_id": "tbl_35_1", "page_id": 35, "method": "pdfplumber.find_tables", "bbox": [54.5, 84.53979999999996, 540.2957333333334, 516.8295], "csv": "tables\\table_35_1.csv"}
+{"table_id": "tbl_35_2", "page_id": 35, "method": "pdfplumber.extract_tables", "bbox": null, "csv": "tables\\table_35_2.csv"}
+{"table_id": "tbl_41_1", "page_id": 41, "method": "pdfplumber.find_tables", "bbox": [54.220000000000006, 632.32988, 541.38, 712.6570500000001], "csv": "tables\\table_41_1.csv"}
+{"table_id": "tbl_41_2", "page_id": 41, "method": "pdfplumber.extract_tables", "bbox": null, "csv": "tables\\table_41_2.csv"}
+{"table_id": "tbl_42_1", "page_id": 42, "method": "pdfplumber.find_tables", "bbox": [54.20533333333335, 448.31014999999996, 541.38, 742.3501499999999], "csv": "tables\\table_42_1.csv"}
+{"table_id": "tbl_42_2", "page_id": 42, "method": "pdfplumber.extract_tables", "bbox": null, "csv": "tables\\table_42_2.csv"}
+{"table_id": "tbl_51_1", "page_id": 51, "method": "pdfplumber.find_tables", "bbox": [54.29999999999999, 84.56899999999996, 540.9200000000001, 604.5317500000001], "csv": "tables\\table_51_1.csv"}
+{"table_id": "tbl_51_2", "page_id": 51, "method": "pdfplumber.extract_tables", "bbox": null, "csv": "tables\\table_51_2.csv"}
+{"table_id": "tbl_54_1", "page_id": 54, "method": "pdfplumber.find_tables", "bbox": [54.44444444444444, 77.22133333333333, 541.49575, 289.35979999999995], "csv": "tables\\table_54_1.csv"}
+{"table_id": "tbl_54_2", "page_id": 54, "method": "pdfplumber.extract_tables", "bbox": null, "csv": "tables\\table_54_2.csv"}
+{"table_id": "tbl_63_1", "page_id": 63, "method": "pdfplumber.find_tables", "bbox": [54.13999999999999, 84.50009999999997, 539.6400000000001, 632.1002], "csv": "tables\\table_63_1.csv"}
+{"table_id": "tbl_63_2", "page_id": 63, "method": "pdfplumber.extract_tables", "bbox": null, "csv": "tables\\table_63_2.csv"}
+{"table_id": "tbl_65_1", "page_id": 65, "method": "pdfplumber.find_tables", "bbox": [54.13999999999999, 515.8928, 541.3000000000001, 744.5726999999999], "csv": "tables\\table_65_1.csv"}
+{"table_id": "tbl_65_2", "page_id": 65, "method": "pdfplumber.extract_tables", "bbox": null, "csv": "tables\\table_65_2.csv"}
+{"table_id": "tbl_66_1", "page_id": 66, "method": "pdfplumber.find_tables", "bbox": [54.2518, 639.3229500000001, 540.7757333333334, 745.271], "csv": "tables\\table_66_1.csv"}
+{"table_id": "tbl_66_2", "page_id": 66, "method": "pdfplumber.extract_tables", "bbox": null, "csv": "tables\\table_66_2.csv"}
+{"table_id": "tbl_67_1", "page_id": 67, "method": "pdfplumber.find_tables", "bbox": [54.220000000000006, 595.32295, 540.5643333333333, 734.9229], "csv": "tables\\table_67_1.csv"}
+{"table_id": "tbl_67_2", "page_id": 67, "method": "pdfplumber.extract_tables", "bbox": null, "csv": "tables\\table_67_2.csv"}
+{"table_id": "tbl_75_1", "page_id": 75, "method": "pdfplumber.find_tables", "bbox": [54.5, 84.50009999999997, 540.0, 370.60009999999994], "csv": "tables\\table_75_1.csv"}
+{"table_id": "tbl_75_2", "page_id": 75, "method": "pdfplumber.extract_tables", "bbox": null, "csv": "tables\\table_75_2.csv"}
+{"table_id": "tbl_77_1", "page_id": 77, "method": "pdfplumber.find_tables", "bbox": [54.5, 534.7540499999999, 540.7200000000001, 685.4540499999999], "csv": "tables\\table_77_1.csv"}
+{"table_id": "tbl_77_2", "page_id": 77, "method": "pdfplumber.extract_tables", "bbox": null, "csv": "tables\\table_77_2.csv"}
+{"table_id": "tbl_78_1", "page_id": 78, "method": "pdfplumber.find_tables", "bbox": [54.42857142857143, 76.58414999999997, 540.5557333333334, 258.4643], "csv": "tables\\table_78_1.csv"}
+{"table_id": "tbl_78_2", "page_id": 78, "method": "pdfplumber.extract_tables", "bbox": null, "csv": "tables\\table_78_2.csv"}
+{"table_id": "tbl_87_1", "page_id": 87, "method": "pdfplumber.find_tables", "bbox": [55.02423529411765, 84.53715, 540.5242352941177, 705.1371499999999], "csv": "tables\\table_87_1.csv"}
+{"table_id": "tbl_87_2", "page_id": 87, "method": "pdfplumber.extract_tables", "bbox": null, "csv": "tables\\table_87_2.csv"}
+{"table_id": "tbl_101_1", "page_id": 101, "method": "pdfplumber.find_tables", "bbox": [54.5, 84.58095000000003, 540.0, 405.63695000000007], "csv": "tables\\table_101_1.csv"}
+{"table_id": "tbl_101_2", "page_id": 101, "method": "pdfplumber.extract_tables", "bbox": null, "csv": "tables\\table_101_2.csv"}

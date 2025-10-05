@@ -21,13 +21,6 @@ Thumbs.db
 .ipynb_checkpoints/
 *.ipynb
 
-# --- Project data & generated outputs ---
-data/
-!data/README.md
-outputs/
-!outputs/README.md
-logs/
-tmp/
 
 # --- Large binaries (keep out unless using LFS) ---
 *.pdf
