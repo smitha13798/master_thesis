@@ -1,18 +1,13 @@
 {
   "meta": {
     "name": "IDF Type 2 Diabetes KG",
-    "version": "0.1.0",
-    "description": "Schema for extracting a knowledge graph from the IDF guidelines PDF."
+    "version": "0.2.0",
+    "description": "Refined schema for extracting a dense, visualizable knowledge graph from the IDF guidelines PDF."
   },
   "entities": {
     "DocumentSection": {
-      "key": [
-        "id"
-      ],
-      "required": [
-        "id",
-        "title"
-      ],
+      "key": ["id"],
+      "required": ["id", "title"],
       "properties": {
         "id": "string",
         "title": "string",
@@ -23,13 +18,8 @@
       }
     },
     "Recommendation": {
-      "key": [
-        "id"
-      ],
-      "required": [
-        "id",
-        "text"
-      ],
+      "key": ["id"],
+      "required": ["id", "text"],
       "properties": {
         "id": "string",
         "text": "string",
@@ -45,13 +35,8 @@
       }
     },
     "Population": {
-      "key": [
-        "id"
-      ],
-      "required": [
-        "id",
-        "name"
-      ],
+      "key": ["id"],
+      "required": ["id", "name"],
       "properties": {
         "id": "string",
         "name": "string",
@@ -63,25 +48,27 @@
       }
     },
     "Condition": {
-      "key": [
-        "name"
-      ],
-      "required": [
-        "name"
-      ],
+      "key": ["name"],
+      "required": ["name"],
       "properties": {
         "name": "string",
-        "aliases": "list[string]"
+        "aliases": "list[string]",
+        "coding": "map[string,string]"  
+      }
+    },
+    "Test": {
+      "key": ["name"],
+      "required": ["name"],
+      "properties": {
+        "name": "string",
+        "aliases": "list[string]",
+        "units": "list[string]",
+        "loinc": "string"
       }
     },
     "Intervention": {
-      "key": [
-        "name",
-        "class"
-      ],
-      "required": [
-        "name"
-      ],
+      "key": ["name","class"],
+      "required": ["name"],
       "properties": {
         "name": "string",
         "class": "string",
@@ -91,16 +78,8 @@
       }
     },
     "Target": {
-      "key": [
-        "metric",
-        "comparator",
-        "value",
-        "range",
-        "units"
-      ],
-      "required": [
-        "metric"
-      ],
+      "key": ["metric","comparator","value","range","units"],
+      "required": ["metric"],
       "properties": {
         "metric": "string",
         "comparator": "string",
@@ -117,28 +96,18 @@
       }
     },
     "DiagnosticCriterion": {
-      "key": [
-        "authority",
-        "condition",
-        "test",
-        "cutpoint_min",
-        "cutpoint_max",
-        "units"
-      ],
-      "required": [
-        "authority",
-        "test"
-      ],
+      "key": ["authority","name","status","units","cutpoint_min","cutpoint_max"],
+      "required": ["authority","name"],
       "properties": {
-        "authority": "string",
-        "status": "string",
-        "condition": "string",
-        "test": "string",
+        "authority": "string",         
+        "name": "string",              
+        "status": "string",            
+        "test_ref": "string",          
+        "units": "string",
         "cutpoint_min": "float",
         "cutpoint_max": "float",
         "comparator_min": "string",
         "comparator_max": "string",
-        "units": "string",
         "notes": "string",
         "source_page": "int",
         "source_quote": "string",
@@ -147,12 +116,8 @@
       }
     },
     "Outcome": {
-      "key": [
-        "name"
-      ],
-      "required": [
-        "name"
-      ],
+      "key": ["name"],
+      "required": ["name"],
       "properties": {
         "name": "string",
         "definition": "string",
@@ -160,13 +125,8 @@
       }
     },
     "CareLevel": {
-      "key": [
-        "id"
-      ],
-      "required": [
-        "id",
-        "name"
-      ],
+      "key": ["id"],
+      "required": ["id","name"],
       "properties": {
         "id": "string",
         "name": "string",
@@ -174,159 +134,82 @@
       }
     },
     "EvidenceItem": {
-      "key": [
-        "id"
-      ],
-      "required": [
-        "id",
-        "type"
-      ],
+      "key": ["id"],
+      "required": ["id","type"],
       "properties": {
         "id": "string",
-        "type": "string",
+        "type": "string",    
         "bibliography": "string",
         "caption": "string",
         "page": "int",
-        "file_path": "string"
+        "file_path": "string",
+        "follow_up": "string",
+        "effect_size": "string"
+      }
+    },
+    "Program": {
+      "key": ["name"],
+      "required": ["name"],
+      "properties": {
+        "name": "string",
+        "aliases": "list[string]",
+        "country": "string",
+        "duration": "string",
+        "notes": "string"
+      }
+    },
+    "RiskScore": {
+      "key": ["name"],
+      "required": ["name"],
+      "properties": {
+        "name": "string",
+        "aliases": "list[string]",
+        "inputs": "list[string]"
       }
     }
   },
   "relationships": {
-    "IN_SECTION": {
-      "from": "Recommendation",
-      "to": "DocumentSection",
-      "properties": {
-        "source_page": "int",
-        "source_quote": "string",
-        "confidence": "float"
-      }
-    },
-    "APPLIES_TO": {
-      "from": "Recommendation",
-      "to": "Population",
-      "properties": {
-        "source_page": "int",
-        "source_quote": "string",
-        "confidence": "float"
-      }
-    },
-    "ABOUT_CONDITION": {
-      "from": "Recommendation",
-      "to": "Condition",
-      "properties": {
-        "source_page": "int",
-        "source_quote": "string",
-        "confidence": "float"
-      }
-    },
-    "RECOMMENDS_INTERVENTION": {
-      "from": "Recommendation",
-      "to": "Intervention",
-      "properties": {
-        "source_page": "int",
-        "source_quote": "string",
-        "confidence": "float"
-      }
-    },
-    "TARGETS": {
-      "from": "Recommendation",
-      "to": "Target",
-      "properties": {
-        "source_page": "int",
-        "source_quote": "string",
-        "confidence": "float"
-      }
-    },
-    "HAS_CARE_LEVEL": {
-      "from": "Recommendation",
-      "to": "CareLevel",
-      "properties": {
-        "source_page": "int",
-        "source_quote": "string",
-        "confidence": "float"
-      }
-    },
-    "SUPPORTED_BY": {
-      "from": "Recommendation",
-      "to": "EvidenceItem",
-      "properties": {
-        "source_page": "int",
-        "source_quote": "string",
-        "confidence": "float"
-      }
-    },
-    "DIAGNOSED_BY": {
-      "from": "Condition",
-      "to": "DiagnosticCriterion",
-      "properties": {
-        "source_page": "int",
-        "source_quote": "string",
-        "confidence": "float"
-      }
-    },
-    "IMPROVES": {
-      "from": "Intervention",
-      "to": "Outcome",
-      "properties": {
-        "source_page": "int",
-        "source_quote": "string",
-        "confidence": "float"
-      }
-    }
+    "IN_SECTION":        {"from": "Recommendation", "to": "DocumentSection", "properties": {"source_page": "int","source_quote": "string","confidence": "float"}},
+    "APPLIES_TO":        {"from": "Recommendation", "to": "Population",      "properties": {"source_page": "int","source_quote": "string","confidence": "float"}},
+    "ABOUT_CONDITION":   {"from": "Recommendation", "to": "Condition",       "properties": {"source_page": "int","source_quote": "string","confidence": "float"}},
+    "RECOMMENDS_INTERVENTION": {"from": "Recommendation", "to": "Intervention","properties": {"source_page": "int","source_quote": "string","confidence": "float"}},
+    "TARGETS":           {"from": "Recommendation", "to": "Target",          "properties": {"source_page": "int","source_quote": "string","confidence": "float"}},
+    "HAS_CARE_LEVEL":    {"from": "Recommendation", "to": "CareLevel",       "properties": {"source_page": "int","source_quote": "string","confidence": "float"}},
+    "SUPPORTED_BY":      {"from": "Recommendation", "to": "EvidenceItem",    "properties": {"source_page": "int","source_quote": "string","confidence": "float"}},
+
+    "HAS_TEST":          {"from": "DiagnosticCriterion", "to": "Test",       "properties": {"op": "string","value": "float","range": "string","unit": "string","authority": "string"}},
+    "TEST_DEFINES_STAGE":{"from": "DiagnosticCriterion", "to": "Condition",  "properties": {"authority": "string"}},
+    "DIAGNOSED_BY":      {"from": "Condition",           "to": "DiagnosticCriterion", "properties": {"source_page": "int","source_quote": "string","confidence": "float"}},
+
+    "IMPROVES":          {"from": "Intervention", "to": "Outcome",           "properties": {"source_page": "int","source_quote": "string","confidence": "float","population": "string"}},
+    "PREVENTS":          {"from": "Intervention", "to": "Outcome",           "properties": {"source_page": "int","source_quote": "string","confidence": "float","population": "string"}},
+    "NO_EFFECT_IN":      {"from": "Intervention", "to": "Population",        "properties": {"source_page": "int","source_quote": "string","confidence": "float","note": "string"}},
+
+    "SCREENING_OPTION":  {"from": "CareLevel", "to": "Test",                 "properties": {"note": "string"}},
+    "SCREENING_FLOW":    {"from": "RiskScore", "to": "Test",                 "properties": {"note": "string"}},
+    "RECOMMENDS_PROGRAM":{"from": "CareLevel", "to": "Program",              "properties": {"note": "string"}}
   },
   "validation": {
     "enums": {
-      "care_level": [
-        "optimal",
-        "basic",
-        "both"
-      ],
-      "authority": [
-        "WHO",
-        "ADA",
-        "IDF",
-        "emerging"
-      ],
-      "status": [
-        "established",
-        "emerging"
-      ],
-      "comparator": [
-        "<",
-        "\u2264",
-        "=",
-        "\u2265",
-        ">",
-        "\u2248"
-      ]
+      "care_level": ["optimal","basic","both"],
+      "authority": ["WHO","ADA","IDF","Emerging"],
+      "status": ["established","proposed"],
+      "comparator": ["<","≤","=","≥",">","≈"],
+      "evidence_type": ["RCT","Meta-analysis","Guideline","Cohort","Consensus"]
     },
-    "units": [
-      "%",
-      "mmol/L",
-      "mg/dL"
-    ],
+    "units": ["%","mmol/L","mg/dL"],
     "allowed_labels": [
-      "DocumentSection",
-      "Recommendation",
-      "Population",
-      "Condition",
-      "Intervention",
-      "Target",
-      "DiagnosticCriterion",
-      "Outcome",
-      "CareLevel",
-      "EvidenceItem"
+      "DocumentSection","Recommendation","Population","Condition","Test","Intervention","Target",
+      "DiagnosticCriterion","Outcome","CareLevel","EvidenceItem","Program","RiskScore"
     ],
     "allowed_relationships": [
-      "IN_SECTION",
-      "APPLIES_TO",
-      "ABOUT_CONDITION",
-      "RECOMMENDS_INTERVENTION",
-      "TARGETS",
-      "HAS_CARE_LEVEL",
-      "SUPPORTED_BY",
-      "DIAGNOSED_BY",
-      "IMPROVES"
-    ]
+      "IN_SECTION","APPLIES_TO","ABOUT_CONDITION","RECOMMENDS_INTERVENTION","TARGETS","HAS_CARE_LEVEL","SUPPORTED_BY",
+      "HAS_TEST","TEST_DEFINES_STAGE","DIAGNOSED_BY","IMPROVES","PREVENTS","NO_EFFECT_IN",
+      "SCREENING_OPTION","SCREENING_FLOW","RECOMMENDS_PROGRAM"
+    ],
+    "constraints": {
+      "no_overlapping_ranges_per_authority": true,
+      "require_units_for_numeric_cutpoints": true
+    }
   }
 }

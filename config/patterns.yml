@@ -1,66 +1,127 @@
-version: 0.1.0
+version: 0.2.0
 
 tables:
   caption_markers:
-    - '(?i)^table\s+\d+'
-    - '(?i)^figure\s+\d+'
+    - '(?i)^table\\s+\\d+'
+    - '(?i)^figure\\s+\\d+'
   care_level_headers:
-    - '(?i)optimal care'
-    - '(?i)basic care'
+    - '(?i)\\boptimal\\s+care\\b'
+    - '(?i)\\bbasic\\s+care\\b'
 
 numbers_units:
-  range_mmol: '(\d+(?:\.\d+)?)\s*[\-–—]\s*(\d+(?:\.\d+)?)\s*(?:mmol\/?L)'
-  range_mgdl: '(\d+(?:\.\d+)?)\s*[\-–—]\s*(\d+(?:\.\d+)?)\s*(?:mg\/?dL)'
-  cmp_value_mmol: '(≤|>=|≥|<|>)\s*(\d+(?:\.\d+)?)\s*(?:mmol\/?L)'
-  cmp_value_percent: '(≤|>=|≥|<|>)\s*(\d+(?:\.\d+)?)\s*%'
+  range_mmol: '(?<min>\\d+(?:\\.\\d+)?)\\s*[\\-–—]\\s*(?<max>\\d+(?:\\.\\d+)?)\\s*(?:mmol\\/?L)'
+  range_mgdl: '(?<min>\\d+(?:\\.\\d+)?)\\s*[\\-–—]\\s*(?<max>\\d+(?:\\.\\d+)?)\\s*(?:mg\\/?dL)'
+  cmp_value_mmol: '(?<op>≤|>=|≥|<|>)\\s*(?<val>\\d+(?:\\.\\d+)?)\\s*(?:mmol\\/?L)'
+  cmp_value_mgdl: '(?<op>≤|>=|≥|<|>)\\s*(?<val>\\d+(?:\\.\\d+)?)\\s*(?:mg\\/?dL)'
+  cmp_value_percent: '(?<op>≤|>=|≥|<|>)\\s*(?<val>\\d+(?:\\.\\d+)?)\\s*%'
 
-targets:
-  hba1c_line: '(?i)h\s*b\s*a\s*1\s*c'
-  smbg_postprandial: '(?i)(post\-?prandial|after\s*meal|pp)'
-  smbg_fasting: '(?i)(fasting|pre\-?prandial|before\s*breakfast)'
-  tir_cgm: '(?i)(time\s*in\s*range|tir|cgm)'
+sections:
+  recommendation_block: '(?i)^recommendations?$'
+  chapter: '(?i)^chapter\\s+\\d+'
+  section_anchor: '(?i)^(introduction|screening|diagnosis|glycaemic\\s*targets|non\\-?insulin|insulin|cardio\\-?renal|prevention|programmes?)\\b'
 
-diagnosis_keywords:
-  conditions: ['(?i)diabetes', '(?i)ifg', '(?i)igt', '(?i)normal']
-  tests: ['(?i)fpg', '(?i)2\s*h\s*ogtt', '(?i)1\s*h\s*ogtt', '(?i)hba1c']
-  authorities: ['(?i)who', '(?i)ada']
+diagnostics:
+  # Diabetes diagnosis (WHO/ADA established)
+  - id: DIAB_FPG
+    authority: WHO/ADA
+    criterion_name: "Diabetes"
+    test: "FPG"
+    pattern: '(?i)fasting\\s+plasma\\s+glucose.*?(?<op>≥|>=)\\s*(?<val>7\\.0)\\s*mmol\\/L|(?<val_mg>126)\\s*mg\\/dL'
+    props: { status: established, units: "mmol/L", comparator_min: "≥" }
 
-populations:
-  - '(?i)elderly|older\s+adult'
-  - '(?i)newly\s*diagnosed'
-  - '(?i)obese|overweight'
-  - '(?i)renal|ckd|eGFR'
-  - '(?i)heart\s*failure|hf'
-  - '(?i)ascvd'
-  - '(?i)pregnan'
+  - id: DIAB_2H_OGTT
+    authority: WHO/ADA
+    criterion_name: "Diabetes"
+    test: "2h OGTT"
+    pattern: '(?i)(2\\s*h(?:our)?|two\\s*hour).*?(?<op>≥|>=)\\s*(?<val>11\\.1)\\s*mmol\\/L|(?<val_mg>200)\\s*mg\\/dL'
+    props: { status: established, units: "mmol/L", comparator_min: "≥" }
+
+  - id: DIAB_HBA1C
+    authority: WHO/ADA
+    criterion_name: "Diabetes"
+    test: "HbA1c"
+    pattern: '(?i)hba1c.*?(?<op>≥|>=)\\s*(?<val>6\\.5)\\s*%'
+    props: { status: established, units: "%", comparator_min: "≥" }
+
+  # Intermediate hyperglycaemia (prediabetes) ranges
+  - id: IH_IFG_WHO
+    authority: WHO
+    criterion_name: "IFG"
+    test: "FPG"
+    pattern: '(?i)fasting\\s+plasma\\s+glucose\\s*(?<min>6\\.1)\\s*[–—-]\\s*(?<max>6\\.9)\\s*mmol\\/L'
+    props: { status: established, units: "mmol/L" }
+
+  - id: IH_IFG_ADA
+    authority: ADA
+    criterion_name: "IFG"
+    test: "FPG"
+    pattern: '(?i)fasting\\s+plasma\\s+glucose\\s*(?<min>5\\.6)\\s*[–—-]\\s*(?<max>6\\.9)\\s*mmol\\/L'
+    props: { status: established, units: "mmol/L" }
+
+  - id: IH_IGT
+    authority: WHO/ADA
+    criterion_name: "IGT"
+    test: "2h OGTT"
+    pattern: '(?i)(2\\s*h(?:our)?).*?(?<min>7\\.8)\\s*[–—-]\\s*(?<max>11\\.0)\\s*mmol\\/L'
+    props: { status: established, units: "mmol/L" }
+
+  - id: IH_HBA1C_ADA
+    authority: ADA
+    criterion_name: "Prediabetes (HbA1c)"
+    test: "HbA1c"
+    pattern: '(?i)hba1c\\s*(?<min>5\\.7)\\%\\s*[–—-]\\s*(?<max>6\\.4)\\%'
+    props: { status: established, units: "%"}
+
+  # 1-hour OGTT (IDF position – proposed)
+  - id: ONE_HOUR_PREDICTOR
+    authority: IDF
+    criterion_name: "1h PG predictor"
+    test: "1h OGTT"
+    pattern: '(?i)1\\s*h(?:our)?\\s*(?:plasma\\s+)?glucose.*?(?<op>≥|>=)\\s*(?<val>8\\.6)\\s*mmol\\/L|(?<val_mg>155)\\s*mg\\/dL'
+    props: { status: proposed, units: "mmol/L", comparator_min: "≥" }
+
+  - id: ONE_HOUR_DIABETES
+    authority: IDF
+    criterion_name: "1h PG diabetes (proposed)"
+    test: "1h OGTT"
+    pattern: '(?i)1\\s*h(?:our)?\\s*(?:plasma\\s+)?glucose.*?(?<op>≥|>=)\\s*(?<val>11\\.6)\\s*mmol\\/L|(?<val_mg>210)\\s*mg\\/dL'
+    props: { status: proposed, units: "mmol/L", comparator_min: "≥" }
+
+screening:
+  risk_score_to_test:
+    - '(?i)(FINDRISC|ADA\\s*risk\\s*test|AUSDRISK).*?(?=then|followed\\s*by|and)'
 
 interventions:
-  classes:
-    - '(?i)sglt\s*2\s*i|sglt2\s*inhibitor'
-    - '(?i)glp\s*\-?1\s*ra|glp\-?1\s*receptor\s*agonist'
-    - '(?i)insulin'
-    - '(?i)metformin'
-    - '(?i)acei|angiotensin\s*converting\s*enzyme'
-    - '(?i)arb|angiotensin\s*receptor\s*blocker'
-    - '(?i)beta\-?blocker'
-    - '(?i)mra|mineralocorticoid\s*receptor\s*antagonist'
-    - '(?i)finerenone'
-    - '(?i)statin'
-  monitoring:
-    - '(?i)cgm|continuous\s*glucose'
-    - '(?i)smbg|self\-monitored'
-    - '(?i)uacr|albumin'
-    - '(?i)eGFR'
-    - '(?i)ecg|echo|\bBNP\b'
+  lifestyle:
+    - '(?i)structured\\s+lifestyle|intensive\\s+lifestyle|diet\\s+and\\s+(exercise|activity)'
+  metformin:
+    - '(?i)\\bmetformin\\b'
+  acarbose:
+    - '(?i)\\bacarbose\\b'
+  tzd:
+    - '(?i)thiazolidinedione|pioglitazone|rosiglitazone'
+  glp1ra:
+    - '(?i)glp-?1\\s*(receptor\\s*agonist|ra)|semaglutide|liraglutide|dulaglutide|exenatide|tirzepatide'
+  sglt2i:
+    - '(?i)sglt-?2|empagliflozin|dapagliflozin|canagliflozin|ertugliflozin'
+
+populations:
+  - '(?i)impaired\\s+glucose\\s+tolerance|\\bIGT\\b'
+  - '(?i)is(o| )lated\\s+impaired\\s+fasting\\s+glucose|\\bIFG\\b(?!.*IGT)'
+  - '(?i)high\\s*risk|risk\\s*score'
+  - '(?i)obese|overweight'
+  - '(?i)elder(ly)?|older\\s+adult'
 
 outcomes:
-  - '(?i)heart\s*failure|hf'
+  - '(?i)prevents|delays\\s+(type\\s*2\\s*)?diabetes'
+  - '(?i)reduces|lowers\\s+hba1c'
+  - '(?i)heart\\s*failure|\\bHF\\b'
   - '(?i)ckd|kidney'
-  - '(?i)mace|major\s*adverse'
-  - '(?i)cv\s*death|cardiovascular\s*death'
-  - '(?i)hospitalization'
+  - '(?i)mace|major\\s*adverse'
+  - '(?i)cv\\s*death|cardiovascular\\s*death'
+  - '(?i)hospitali[sz]ation'
 
 headings:
   recommendation_block: '(?i)^recommendations?$'
-  chapter: '(?i)^chapter\s+\d+'
-  section: '(?i)^(introduction|screening|diagnosis|glycaemic\s*targets|non\-?insulin|insulin|cardio\-?renal)'
+  chapter: '(?i)^chapter\\s+\\d+'
+  section: '(?i)^(introduction|screening|diagnosis|glycaemic\\s*targets|non\\-?insulin|insulin|cardio\\-?renal|prevention|programmes?)\\b'

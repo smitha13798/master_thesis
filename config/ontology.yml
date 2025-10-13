@@ -1,8 +1,23 @@
-version: 0.1.0
+version: 0.2.0
+
+authorities:
+  WHO: ["World Health Organization"]
+  ADA: ["American Diabetes Association"]
+  IDF: ["International Diabetes Federation"]
+  Emerging: ["position statement", "proposal"]
 
 conditions:
   Type 2 Diabetes:
     aliases: ["T2DM", "Type II Diabetes", "Type 2 DM"]
+    coding: {ICD10: "E11"}
+  Intermediate hyperglycaemia:
+    aliases: ["Prediabetes", "Intermediate hyperglycemia", "IH"]
+  IFG:
+    aliases: ["Impaired fasting glucose"]
+  IGT:
+    aliases: ["Impaired glucose tolerance"]
+  Gestational Diabetes:
+    aliases: ["GDM"]
   ASCVD:
     aliases: ["atherosclerotic cardiovascular disease"]
   HF:
@@ -12,57 +27,37 @@ conditions:
   MASLD:
     aliases: ["metabolic dysfunction-associated steatotic liver disease", "fatty liver"]
 
-interventions:
-  SGLT2 inhibitor:
-    class: "SGLT2i"
-    aliases: ["SGLT2i", "SGLT-2 inhibitor", "empagliflozin", "dapagliflozin", "canagliflozin", "ertugliflozin"]
-  GLP-1 receptor agonist:
-    class: "GLP-1RA"
-    aliases: ["GLP1RA", "GLP-1RA", "semaglutide", "liraglutide", "dulaglutide", "exenatide", "tirzepatide"]
-  Metformin:
-    class: "Biguanide"
-    aliases: ["metformin hydrochloride"]
-  Insulin:
-    class: "Insulin"
-    aliases: ["basal insulin", "premix insulin", "bolus insulin"]
-  ACE inhibitor:
-    class: "ACEi"
-    aliases: ["ACEi", "angiotensin-converting enzyme inhibitor", "enalapril", "lisinopril", "ramipril"]
-  ARB:
-    class: "ARB"
-    aliases: ["angiotensin receptor blocker", "losartan", "valsartan", "olmesartan", "irbesartan"]
-  Beta-blocker:
-    class: "BetaBlocker"
-    aliases: ["beta blocker", "metoprolol", "bisoprolol", "carvedilol"]
-  Mineralocorticoid receptor antagonist:
-    class: "MRA"
-    aliases: ["non-steroidal MRA", "spironolactone", "eplerenone", "finerenone"]
-  Statin:
-    class: "Statin"
-    aliases: ["atorvastatin", "rosuvastatin", "simvastatin", "pravastatin"]
-
 tests_and_metrics:
   HbA1c:
     aliases: ["A1c", "glycated hemoglobin", "hba1c"]
     units: ["%"]
+    loinc: "41995-2"
   FPG:
     aliases: ["fasting plasma glucose", "fasting glucose"]
     units: ["mmol/L", "mg/dL"]
+    loinc: "14771-0"
   2h OGTT:
-    aliases: ["2-hour OGTT", "2 h OGTT", "2h glucose", "OGTT 2h"]
+    aliases: ["2-hour OGTT", "2 h OGTT", "2h glucose", "OGTT 2h", "2h plasma glucose"]
     units: ["mmol/L", "mg/dL"]
+    loinc: "1518-0"
   1h OGTT:
-    aliases: ["1-hour OGTT", "1 h OGTT", "1h glucose", "OGTT 1h"]
+    aliases: ["1-hour OGTT", "1 h OGTT", "1h glucose", "OGTT 1h", "1h plasma glucose"]
     units: ["mmol/L", "mg/dL"]
-  SMBG Fasting:
-    aliases: ["fasting SMBG", "pre-prandial SMBG", "preprandial SMBG", "before breakfast"]
-    units: ["mmol/L", "mg/dL"]
-  SMBG Postprandial:
-    aliases: ["post-prandial SMBG", "postprandial", "after meal", "PP"]
-    units: ["mmol/L", "mg/dL"]
+
   CGM Time-in-Range:
     aliases: ["TIR", "time in range", "CGM TIR"]
     units: ["%"]
+  SMBG fasting:
+    aliases: ["fasting SMBG", "fasting capillary glucose"]
+    units: ["mmol/L", "mg/dL"]
+  SMBG post-meal:
+    aliases: ["post-prandial SMBG", "postprandial", "after meal", "PP"]
+    units: ["mmol/L", "mg/dL"]
+
+risk_scores:
+  FINDRISC: ["Finnish Diabetes Risk Score"]
+  ADA Risk Test: ["ADA risk score"]
+  AUSDRISK: ["Australian type 2 diabetes risk assessment tool"]
 
 care_levels:
   optimal:
@@ -72,20 +67,50 @@ care_levels:
     name: "Basic Care"
     aliases: ["basic"]
 
-units:
-  "%": ["percent", "pct"]
-  "mmol/L": ["mmoll", "mmol per L"]
-  "mg/dL": ["mgdl", "mg per dL"]
+interventions:
+  Structured lifestyle:
+    class: "Lifestyle"
+    aliases: ["intensive lifestyle", "lifestyle modification", "diet and activity"]
+  Metformin:
+    class: "Biguanide"
+    aliases: ["metformin hydrochloride"]
+  Acarbose:
+    class: "Alpha-glucosidase inhibitor"
+    aliases: ["acarbose"]
+  Thiazolidinedione:
+    class: "TZD"
+    aliases: ["pioglitazone", "rosiglitazone"]
+  GLP-1 receptor agonist:
+    class: "GLP-1RA"
+    aliases: ["semaglutide", "liraglutide", "dulaglutide", "exenatide", "tirzepatide"]
+  SGLT2 inhibitor:
+    class: "SGLT2i"
+    aliases: ["empagliflozin", "dapagliflozin", "canagliflozin", "ertugliflozin"]
+  Insulin:
+    class: "Insulin"
+    aliases: ["basal insulin", "premix insulin", "bolus insulin"]
 
 populations:
+  Adults:
+    aliases: ["adult", "aged 18 years and older"]
   Elderly:
     aliases: ["older adult", "older people", "elder"]
+  IGT:
+    aliases: ["impaired glucose tolerance"]
+  Isolated IFG:
+    aliases: ["IFG without IGT", "isolated impaired fasting glucose"]
+  High risk:
+    aliases: ["at risk", "elevated risk", "risk score positive"]
   Newly diagnosed:
     aliases: ["newly-diagnosed", "at diagnosis"]
   Obese:
     aliases: ["obesity", "overweight"]
 
 outcomes:
+  Prevents/delays T2D:
+    aliases: ["prevents type 2 diabetes", "delays onset of diabetes"]
+  Lowers HbA1c:
+    aliases: ["reduces HbA1c"]
   HF hospitalization:
     aliases: ["heart failure hospitalization"]
   CKD progression:
@@ -94,3 +119,8 @@ outcomes:
     aliases: ["major adverse cardiovascular events"]
   CV death:
     aliases: ["cardiovascular death"]
+
+units:
+  "%": ["percent", "pct"]
+  "mmol/L": ["mmoll", "mmol per L", "mmol•L−1"]
+  "mg/dL": ["mgdl", "mg per dL"]

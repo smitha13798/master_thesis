@@ -1,32 +1,262 @@
-{"type": "IN_SECTION", "from": "rec_1", "to": "pop_1", "source_page": 4, "source_quote": "IDF Global Clinical Practice  Recommendations for  Managing Type 2 Diabetes 2025 IDF Global Clinical Practice  Recommendations for   Managing Type 2 Diabetes 2025 In Memoriam We are deeply saddened b…", "confidence": 0.9}
-{"type": "APPLIES_TO", "from": "int_1", "to": "cond_1", "source_page": 4, "source_quote": "IDF Global Clinical Practice  Recommendations for  Managing Type 2 Diabetes 2025 IDF Global Clinical Practice  Recommendations for   Managing Type 2 Diabetes 2025 In Memoriam We are deeply saddened b…", "confidence": 0.9}
-{"type": "IMPROVES", "from": "int_1", "to": "outc_1", "source_page": 4, "source_quote": "IDF Global Clinical Practice  Recommendations for  Managing Type 2 Diabetes 2025 IDF Global Clinical Practice  Recommendations for   Managing Type 2 Diabetes 2025 In Memoriam We are deeply saddened b…", "confidence": 0.9}
-{"type": "IN_SECTION", "from": "sec_1", "to": "pers_1", "source_page": 7, "source_quote": "Bernard Omech (Uganda) Project Development, Coordination, and Dissemination Sameer Pathan, Senior Manager at the International Diabetes Federation, served as project lead   and coordinator for this p…", "confidence": 0.9}
-{"type": "IN_SECTION", "from": "sec_1", "to": "org_1", "source_page": 7, "source_quote": "Bernard Omech (Uganda) Project Development, Coordination, and Dissemination Sameer Pathan, Senior Manager at the International Diabetes Federation, served as project lead   and coordinator for this p…", "confidence": 0.9}
-{"type": "APPLIES_TO", "from": "cond_1", "to": "complications_1", "source_page": 11, "source_quote": "If not managed, T2DM can lead to severe  complications, including cardiovascular  disease, chronic kidney disease, retinopathy,  neuropathy, and liver disease. With an early  diagnosis and access to …", "confidence": 0.9}
-{"type": "ABOUT_CONDITION", "from": "cond_1", "to": "diabetes_1", "source_page": 11, "source_quote": "If not managed, T2DM can lead to severe  complications, including cardiovascular  disease, chronic kidney disease, retinopathy,  neuropathy, and liver disease. With an early  diagnosis and access to …", "confidence": 0.9}
-{"type": "TARGETS", "from": "glycaemic_targets_1", "to": "diabetes_1", "source_page": 11, "source_quote": "If not managed, T2DM can lead to severe  complications, including cardiovascular  disease, chronic kidney disease, retinopathy,  neuropathy, and liver disease. With an early  diagnosis and access to …", "confidence": 0.9}
-{"type": "IN_SECTION", "from": "sec_1", "to": "rec_1", "source_page": 13, "source_quote": "The International Diabetes Federation remains  steadfast in its goal to support healthcare  professionals, empower people living with  diabetes, and drive innovation in diabetes care.  We hope these …", "confidence": 0.9}
-{"type": "APPLIES_TO", "from": "rec_1", "to": "pop_1", "source_page": 13, "source_quote": "The International Diabetes Federation remains  steadfast in its goal to support healthcare  professionals, empower people living with  diabetes, and drive innovation in diabetes care.  We hope these …", "confidence": 0.9}
-{"type": "HAS_CARE_LEVEL", "from": "rec_1", "to": "int_1", "source_page": 15, "source_quote": "o A well-trained multidisciplinary health professional team o Decision support systems (registries, reminders, audits, and feedback) Clinical guidance recommendations of national  and international l…", "confidence": 0.9}
-{"type": "APPLIES_TO", "from": "rec_1", "to": "pop_1", "source_page": 15, "source_quote": "o A well-trained multidisciplinary health professional team o Decision support systems (registries, reminders, audits, and feedback) Clinical guidance recommendations of national  and international l…", "confidence": 0.9}
-{"type": "ABOUT_CONDITION", "from": "rec_1", "to": "cond_1", "source_page": 15, "source_quote": "o A well-trained multidisciplinary health professional team o Decision support systems (registries, reminders, audits, and feedback) Clinical guidance recommendations of national  and international l…", "confidence": 0.9}
-{"type": "ABOUT_CONDITION", "from": "sec_1", "to": "cond_1", "source_page": 19, "source_quote": "Detection of Diabetes   and Intermediate   Hyperglycaemia, and  Prevention of Type 2 Diabetes 18", "confidence": 0.7}
-{"type": "ABOUT_CONDITION", "from": "sec_1", "to": "cond_2", "source_page": 19, "source_quote": "Detection of Diabetes   and Intermediate   Hyperglycaemia, and  Prevention of Type 2 Diabetes 18", "confidence": 0.7}
-{"type": "ABOUT_CONDITION", "from": "sec_1", "to": "cond_3", "source_page": 19, "source_quote": "Detection of Diabetes   and Intermediate   Hyperglycaemia, and  Prevention of Type 2 Diabetes 18", "confidence": 0.7}
-{"type": "IN_SECTION", "from": "sec_1", "to": "rec_1", "source_page": 20, "source_quote": "•\t Support the programme with data systems •\t Regularly monitor and evaluate the programme Implement population programmes to  encourage healthier eating, increased  physical activity, and healthy we…", "confidence": 0.85}
-{"type": "RECOMMENDS_INTERVENTION", "from": "rec_1", "to": "int_1", "source_page": 20, "source_quote": "•\t Support the programme with data systems •\t Regularly monitor and evaluate the programme Implement population programmes to  encourage healthier eating, increased  physical activity, and healthy we…", "confidence": 0.85}
-{"type": "APPLIES_TO", "from": "int_1", "to": "pop_1", "source_page": 20, "source_quote": "•\t Support the programme with data systems •\t Regularly monitor and evaluate the programme Implement population programmes to  encourage healthier eating, increased  physical activity, and healthy we…", "confidence": 0.85}
-{"type": "ABOUT_CONDITION", "from": "cond_1", "to": "cond_1", "source_page": 20, "source_quote": "•\t Support the programme with data systems •\t Regularly monitor and evaluate the programme Implement population programmes to  encourage healthier eating, increased  physical activity, and healthy we…", "confidence": 0.85}
-{"type": "HAS_CARE_LEVEL", "from": "intv_1", "to": "target_1", "source_page": 21, "source_quote": "In 2024, an estimated 589 million adults aged 20  to 79 were living with diabetes, giving a prevalence  of 11.1%. Almost one-in-two (42.8%; 251.7million)  adults with diabetes were undiagnosed, with …", "confidence": 0.85}
-{"type": "TARGETS", "from": "rec_1", "to": "target_2", "source_page": 21, "source_quote": "In 2024, an estimated 589 million adults aged 20  to 79 were living with diabetes, giving a prevalence  of 11.1%. Almost one-in-two (42.8%; 251.7million)  adults with diabetes were undiagnosed, with …", "confidence": 0.85}
-{"type": "TARGETS", "from": "c_1", "to": "t_2", "source_page": 23, "source_quote": "2 h plasma glucose* ≥11.1 mmol/L (200 mg/dL) ≥11.1 mmol/L (200 mg/dL) HbA1c ≥6.5% (48 mmol/mol) ≥6.5% (48 mmol/mol) Intermediate hyperglycaemia Impaired fasting glucose (IFG) Fasting plasma glucose 6…", "confidence": 0.9}
-{"type": "TARGETS", "from": "c_1", "to": "t_3", "source_page": 23, "source_quote": "2 h plasma glucose* ≥11.1 mmol/L (200 mg/dL) ≥11.1 mmol/L (200 mg/dL) HbA1c ≥6.5% (48 mmol/mol) ≥6.5% (48 mmol/mol) Intermediate hyperglycaemia Impaired fasting glucose (IFG) Fasting plasma glucose 6…", "confidence": 0.9}
-{"type": "TARGETS", "from": "rec_1", "to": "pop_1", "source_page": 24, "source_quote": "In 2009, an International Expert Committee (IEC)  recommended using an HbA1c of 6.0%–6.4%  (42–47 mmol/mol) to identify people with IH.18  An HbA1c intermediate hyperglycaemia category  termed “predi…", "confidence": 0.95}
-{"type": "TARGETS", "from": "rec_1", "to": "t_1", "source_page": 24, "source_quote": "such as the UK National Institute for Health  and Care Excellence recommends an HbA1c of  6.0%–6.4% (42–47 mmol/mol).20 T2DM incidence for IEC-HbA1c.28 Older age is an important consideration. A stud…", "confidence": 0.85}
-{"type": "TARGETS", "from": "int_1", "to": "pop_1", "source_page": 29, "source_quote": "Summary Randomised controlled studies have  demonstrated the effective prevention of T2DM  in people with IGT across different populations  but a lack of effect in people with isolated IFG.  The effe…", "confidence": 0.85}
-{"type": "APPLIES_TO", "from": "int_1", "to": "cond_1", "source_page": 29, "source_quote": "Summary Randomised controlled studies have  demonstrated the effective prevention of T2DM  in people with IGT across different populations  but a lack of effect in people with isolated IFG.  The effe…", "confidence": 0.85}
-{"type": "DIAGNOSED_BY", "from": "outcome_1", "to": "cond_1", "source_page": 29, "source_quote": "Summary Randomised controlled studies have  demonstrated the effective prevention of T2DM  in people with IGT across different populations  but a lack of effect in people with isolated IFG.  The effe…", "confidence": 0.85}
-{"type": "APPLIES_TO", "from": "sec_1", "to": "pop_1", "source_page": 30, "source_quote": "Scalability Scalability and reach remain a challenge. The US  National DPP has been successful in offering the  programme to over 700,000 at-risk participants  since it began in 2012 but there are an…", "confidence": 0.85}
-{"type": "ABOUT_CONDITION", "from": "sec_1", "to": "cond_1", "source_page": 30, "source_quote": "Scalability Scalability and reach remain a challenge. The US  National DPP has been successful in offering the  programme to over 700,000 at-risk participants  since it began in 2012 but there are an…", "confidence": 0.85}
-{"type": "RECOMMENDS_INTERVENTION", "from": "int_1", "to": "pop_1", "source_page": 30, "source_quote": "Scalability Scalability and reach remain a challenge. The US  National DPP has been successful in offering the  programme to over 700,000 at-risk participants  since it began in 2012 but there are an…", "confidence": 0.85}
+{"src": "con_8d00bd941e", "type": "DEFINED_BY", "dst": "dia_56aa5479e9"}
+{"src": "dia_56aa5479e9", "type": "MEASURED_BY", "dst": "tes_6e27ba431e"}
+{"src": "con_8d00bd941e", "type": "DEFINED_BY", "dst": "dia_105b0dc7ed"}
+{"src": "dia_105b0dc7ed", "type": "MEASURED_BY", "dst": "tes_61a28dd64f"}
+{"src": "con_8d00bd941e", "type": "DEFINED_BY", "dst": "dia_41de4eaf7b"}
+{"src": "dia_41de4eaf7b", "type": "MEASURED_BY", "dst": "tes_dec064134b"}
+{"src": "tes_6e27ba431e", "type": "REQUIRES", "dst": "tes_488901356a", "page_id": 22, "table_id": "tbl_22_1"}
+{"src": "tes_61a28dd64f", "type": "REQUIRES", "dst": "tes_488901356a", "page_id": 22, "table_id": "tbl_22_1"}
+{"src": "tes_dec064134b", "type": "REQUIRES", "dst": "tes_657a65e66d", "page_id": 22, "table_id": "tbl_22_1"}
+{"src": "tes_6e27ba431e", "type": "REQUIRES", "dst": "tes_6eca5388aa", "page_id": 22, "table_id": "tbl_22_1"}
+{"src": "tes_61a28dd64f", "type": "REQUIRES", "dst": "tes_900fa4fb87", "page_id": 22, "table_id": "tbl_22_1"}
+{"src": "tes_dec064134b", "type": "REQUIRES", "dst": "tes_5de5be7352", "page_id": 22, "table_id": "tbl_22_1"}
+{"src": "tes_6e27ba431e", "type": "REQUIRES", "dst": "tes_81113eda14", "page_id": 22, "table_id": "tbl_22_1"}
+{"src": "tes_61a28dd64f", "type": "REQUIRES", "dst": "tes_e93f40b5c0", "page_id": 22, "table_id": "tbl_22_1"}
+{"src": "tes_dec064134b", "type": "REQUIRES", "dst": "tes_ec0c2b92e1", "page_id": 22, "table_id": "tbl_22_1"}
+{"src": "tes_6e27ba431e", "type": "REQUIRES", "dst": "tes_0a5f58dbd6", "page_id": 22, "table_id": "tbl_22_1"}
+{"src": "tes_61a28dd64f", "type": "REQUIRES", "dst": "tes_9f49a5d8c4", "page_id": 22, "table_id": "tbl_22_1"}
+{"src": "tes_dec064134b", "type": "REQUIRES", "dst": "tes_9f49a5d8c4", "page_id": 22, "table_id": "tbl_22_1"}
+{"src": "tes_6e27ba431e", "type": "REQUIRES", "dst": "tes_bb90252de3", "page_id": 22, "table_id": "tbl_22_1"}
+{"src": "tes_dec064134b", "type": "REQUIRES", "dst": "tes_ad1963c433", "page_id": 22, "table_id": "tbl_22_1"}
+{"src": "tes_6e27ba431e", "type": "REQUIRES", "dst": "tes_43920c5163", "page_id": 22, "table_id": "tbl_22_1"}
+{"src": "tes_dec064134b", "type": "REQUIRES", "dst": "tes_c7bbbf5711", "page_id": 22, "table_id": "tbl_22_1"}
+{"src": "tes_6e27ba431e", "type": "REQUIRES", "dst": "tes_179b63a2e9", "page_id": 22, "table_id": "tbl_22_1"}
+{"src": "tes_61a28dd64f", "type": "REQUIRES", "dst": "tes_ce472ff201", "page_id": 22, "table_id": "tbl_22_1"}
+{"src": "tes_dec064134b", "type": "REQUIRES", "dst": "tes_d3dacbe8bf", "page_id": 22, "table_id": "tbl_22_1"}
+{"src": "tes_6e27ba431e", "type": "REQUIRES", "dst": "tes_3091aaefed", "page_id": 22, "table_id": "tbl_22_1"}
+{"src": "tes_dec064134b", "type": "REQUIRES", "dst": "tes_c37679d43b", "page_id": 22, "table_id": "tbl_22_1"}
+{"src": "tes_6e27ba431e", "type": "REQUIRES", "dst": "tes_83a97430f1", "page_id": 22, "table_id": "tbl_22_1"}
+{"src": "tes_dec064134b", "type": "REQUIRES", "dst": "tes_a3b0cc42db", "page_id": 22, "table_id": "tbl_22_1"}
+{"src": "tes_6e27ba431e", "type": "REQUIRES", "dst": "tes_772f90e52d", "page_id": 22, "table_id": "tbl_22_1"}
+{"src": "tes_dec064134b", "type": "REQUIRES", "dst": "tes_8012976b32", "page_id": 22, "table_id": "tbl_22_1"}
+{"src": "tes_6e27ba431e", "type": "REQUIRES", "dst": "tes_e6b6cdc7c5", "page_id": 22, "table_id": "tbl_22_1"}
+{"src": "tes_61a28dd64f", "type": "REQUIRES", "dst": "tes_dc477d9f89", "page_id": 22, "table_id": "tbl_22_1"}
+{"src": "tes_dec064134b", "type": "REQUIRES", "dst": "tes_e6b6cdc7c5", "page_id": 22, "table_id": "tbl_22_1"}
+{"src": "tes_6e27ba431e", "type": "REQUIRES", "dst": "tes_f1e51ded28", "page_id": 22, "table_id": "tbl_22_1"}
+{"src": "tes_61a28dd64f", "type": "REQUIRES", "dst": "tes_fe034cd872", "page_id": 22, "table_id": "tbl_22_1"}
+{"src": "tes_dec064134b", "type": "REQUIRES", "dst": "tes_f1e51ded28", "page_id": 22, "table_id": "tbl_22_1"}
+{"src": "tes_6e27ba431e", "type": "REQUIRES", "dst": "tes_5fd00525bc", "page_id": 22, "table_id": "tbl_22_1"}
+{"src": "tes_61a28dd64f", "type": "REQUIRES", "dst": "tes_4689afffef", "page_id": 22, "table_id": "tbl_22_1"}
+{"src": "tes_dec064134b", "type": "REQUIRES", "dst": "tes_1e89d7f30e", "page_id": 22, "table_id": "tbl_22_1"}
+{"src": "tes_421a6b9571", "type": "REQUIRES", "dst": "tes_8671928ff8", "page_id": 22, "table_id": "tbl_22_2"}
+{"src": "tes_b179cc9069", "type": "REQUIRES", "dst": "tes_8671928ff8", "page_id": 22, "table_id": "tbl_22_2"}
+{"src": "tes_421a6b9571", "type": "REQUIRES", "dst": "tes_770fbfacd9", "page_id": 22, "table_id": "tbl_22_2"}
+{"src": "tes_b179cc9069", "type": "REQUIRES", "dst": "tes_770fbfacd9", "page_id": 22, "table_id": "tbl_22_2"}
+{"src": "tes_421a6b9571", "type": "REQUIRES", "dst": "tes_7ec7cd805a", "page_id": 22, "table_id": "tbl_22_2"}
+{"src": "tes_b179cc9069", "type": "REQUIRES", "dst": "tes_7ec7cd805a", "page_id": 22, "table_id": "tbl_22_2"}
+{"src": "tes_421a6b9571", "type": "REQUIRES", "dst": "tes_a82fc516b2", "page_id": 22, "table_id": "tbl_22_2"}
+{"src": "tes_b179cc9069", "type": "REQUIRES", "dst": "tes_351dca5ed7", "page_id": 22, "table_id": "tbl_22_2"}
+{"src": "tes_421a6b9571", "type": "REQUIRES", "dst": "tes_513870fd8b", "page_id": 22, "table_id": "tbl_22_2"}
+{"src": "tes_b179cc9069", "type": "REQUIRES", "dst": "tes_513870fd8b", "page_id": 22, "table_id": "tbl_22_2"}
+{"src": "tes_421a6b9571", "type": "REQUIRES", "dst": "tes_f4b91534b6", "page_id": 22, "table_id": "tbl_22_2"}
+{"src": "tes_b179cc9069", "type": "REQUIRES", "dst": "tes_8cfa0b669f", "page_id": 22, "table_id": "tbl_22_2"}
+{"src": "tes_6e27ba431e", "type": "REQUIRES", "dst": "tes_488901356a", "page_id": 22, "table_id": "tbl_22_3"}
+{"src": "tes_61a28dd64f", "type": "REQUIRES", "dst": "tes_488901356a", "page_id": 22, "table_id": "tbl_22_3"}
+{"src": "tes_dec064134b", "type": "REQUIRES", "dst": "tes_657a65e66d", "page_id": 22, "table_id": "tbl_22_3"}
+{"src": "tes_6e27ba431e", "type": "REQUIRES", "dst": "tes_6eca5388aa", "page_id": 22, "table_id": "tbl_22_3"}
+{"src": "tes_61a28dd64f", "type": "REQUIRES", "dst": "tes_900fa4fb87", "page_id": 22, "table_id": "tbl_22_3"}
+{"src": "tes_dec064134b", "type": "REQUIRES", "dst": "tes_5de5be7352", "page_id": 22, "table_id": "tbl_22_3"}
+{"src": "tes_6e27ba431e", "type": "REQUIRES", "dst": "tes_81113eda14", "page_id": 22, "table_id": "tbl_22_3"}
+{"src": "tes_61a28dd64f", "type": "REQUIRES", "dst": "tes_e93f40b5c0", "page_id": 22, "table_id": "tbl_22_3"}
+{"src": "tes_dec064134b", "type": "REQUIRES", "dst": "tes_ec0c2b92e1", "page_id": 22, "table_id": "tbl_22_3"}
+{"src": "tes_6e27ba431e", "type": "REQUIRES", "dst": "tes_0a5f58dbd6", "page_id": 22, "table_id": "tbl_22_3"}
+{"src": "tes_61a28dd64f", "type": "REQUIRES", "dst": "tes_9f49a5d8c4", "page_id": 22, "table_id": "tbl_22_3"}
+{"src": "tes_dec064134b", "type": "REQUIRES", "dst": "tes_9f49a5d8c4", "page_id": 22, "table_id": "tbl_22_3"}
+{"src": "tes_6e27ba431e", "type": "REQUIRES", "dst": "tes_bb90252de3", "page_id": 22, "table_id": "tbl_22_3"}
+{"src": "tes_dec064134b", "type": "REQUIRES", "dst": "tes_ad1963c433", "page_id": 22, "table_id": "tbl_22_3"}
+{"src": "tes_6e27ba431e", "type": "REQUIRES", "dst": "tes_43920c5163", "page_id": 22, "table_id": "tbl_22_3"}
+{"src": "tes_dec064134b", "type": "REQUIRES", "dst": "tes_c7bbbf5711", "page_id": 22, "table_id": "tbl_22_3"}
+{"src": "tes_6e27ba431e", "type": "REQUIRES", "dst": "tes_179b63a2e9", "page_id": 22, "table_id": "tbl_22_3"}
+{"src": "tes_61a28dd64f", "type": "REQUIRES", "dst": "tes_ce472ff201", "page_id": 22, "table_id": "tbl_22_3"}
+{"src": "tes_dec064134b", "type": "REQUIRES", "dst": "tes_d3dacbe8bf", "page_id": 22, "table_id": "tbl_22_3"}
+{"src": "tes_6e27ba431e", "type": "REQUIRES", "dst": "tes_3091aaefed", "page_id": 22, "table_id": "tbl_22_3"}
+{"src": "tes_dec064134b", "type": "REQUIRES", "dst": "tes_c37679d43b", "page_id": 22, "table_id": "tbl_22_3"}
+{"src": "tes_6e27ba431e", "type": "REQUIRES", "dst": "tes_83a97430f1", "page_id": 22, "table_id": "tbl_22_3"}
+{"src": "tes_dec064134b", "type": "REQUIRES", "dst": "tes_a3b0cc42db", "page_id": 22, "table_id": "tbl_22_3"}
+{"src": "tes_6e27ba431e", "type": "REQUIRES", "dst": "tes_772f90e52d", "page_id": 22, "table_id": "tbl_22_3"}
+{"src": "tes_dec064134b", "type": "REQUIRES", "dst": "tes_8012976b32", "page_id": 22, "table_id": "tbl_22_3"}
+{"src": "tes_6e27ba431e", "type": "REQUIRES", "dst": "tes_e6b6cdc7c5", "page_id": 22, "table_id": "tbl_22_3"}
+{"src": "tes_61a28dd64f", "type": "REQUIRES", "dst": "tes_dc477d9f89", "page_id": 22, "table_id": "tbl_22_3"}
+{"src": "tes_dec064134b", "type": "REQUIRES", "dst": "tes_e6b6cdc7c5", "page_id": 22, "table_id": "tbl_22_3"}
+{"src": "tes_6e27ba431e", "type": "REQUIRES", "dst": "tes_f1e51ded28", "page_id": 22, "table_id": "tbl_22_3"}
+{"src": "tes_61a28dd64f", "type": "REQUIRES", "dst": "tes_fe034cd872", "page_id": 22, "table_id": "tbl_22_3"}
+{"src": "tes_dec064134b", "type": "REQUIRES", "dst": "tes_f1e51ded28", "page_id": 22, "table_id": "tbl_22_3"}
+{"src": "tes_6e27ba431e", "type": "REQUIRES", "dst": "tes_5fd00525bc", "page_id": 22, "table_id": "tbl_22_3"}
+{"src": "tes_61a28dd64f", "type": "REQUIRES", "dst": "tes_4689afffef", "page_id": 22, "table_id": "tbl_22_3"}
+{"src": "tes_dec064134b", "type": "REQUIRES", "dst": "tes_1e89d7f30e", "page_id": 22, "table_id": "tbl_22_3"}
+{"src": "tes_421a6b9571", "type": "REQUIRES", "dst": "tes_8671928ff8", "page_id": 22, "table_id": "tbl_22_4"}
+{"src": "tes_b179cc9069", "type": "REQUIRES", "dst": "tes_8671928ff8", "page_id": 22, "table_id": "tbl_22_4"}
+{"src": "tes_421a6b9571", "type": "REQUIRES", "dst": "tes_770fbfacd9", "page_id": 22, "table_id": "tbl_22_4"}
+{"src": "tes_b179cc9069", "type": "REQUIRES", "dst": "tes_770fbfacd9", "page_id": 22, "table_id": "tbl_22_4"}
+{"src": "tes_421a6b9571", "type": "REQUIRES", "dst": "tes_7ec7cd805a", "page_id": 22, "table_id": "tbl_22_4"}
+{"src": "tes_b179cc9069", "type": "REQUIRES", "dst": "tes_7ec7cd805a", "page_id": 22, "table_id": "tbl_22_4"}
+{"src": "tes_421a6b9571", "type": "REQUIRES", "dst": "tes_a82fc516b2", "page_id": 22, "table_id": "tbl_22_4"}
+{"src": "tes_b179cc9069", "type": "REQUIRES", "dst": "tes_351dca5ed7", "page_id": 22, "table_id": "tbl_22_4"}
+{"src": "tes_421a6b9571", "type": "REQUIRES", "dst": "tes_513870fd8b", "page_id": 22, "table_id": "tbl_22_4"}
+{"src": "tes_b179cc9069", "type": "REQUIRES", "dst": "tes_513870fd8b", "page_id": 22, "table_id": "tbl_22_4"}
+{"src": "tes_421a6b9571", "type": "REQUIRES", "dst": "tes_f4b91534b6", "page_id": 22, "table_id": "tbl_22_4"}
+{"src": "tes_b179cc9069", "type": "REQUIRES", "dst": "tes_8cfa0b669f", "page_id": 22, "table_id": "tbl_22_4"}
+{"src": "gly_0ce6c6fd3d", "type": "APPLIES_TO_TEST", "dst": "tes_1a514f43e1"}
+{"src": "con_8d00bd941e", "type": "HAS_TARGET", "dst": "gly_0ce6c6fd3d"}
+{"src": "gly_2c9f22eaa0", "type": "APPLIES_TO_TEST", "dst": "tes_6e27ba431e"}
+{"src": "con_8d00bd941e", "type": "HAS_TARGET", "dst": "gly_2c9f22eaa0"}
+{"src": "gly_d11d3129a7", "type": "APPLIES_TO_TEST", "dst": "tes_3e0b9631fa"}
+{"src": "con_8d00bd941e", "type": "HAS_TARGET", "dst": "gly_d11d3129a7"}
+{"src": "tes_684d8413ea", "type": "HAS_PROTOCOL", "dst": "mon_72d03650da"}
+{"src": "tes_684d8413ea", "type": "HAS_PROTOCOL", "dst": "mon_600de4a9c2"}
+{"src": "con_8d00bd941e", "type": "HAS_PROTOCOL", "dst": "mon_4515ddd2f8"}
+{"src": "tes_684d8413ea", "type": "HAS_PROTOCOL", "dst": "mon_127dfff793"}
+{"src": "con_8d00bd941e", "type": "HAS_PROTOCOL", "dst": "mon_cbe3eb65d6"}
+{"src": "con_8d00bd941e", "type": "HAS_PROTOCOL", "dst": "mon_26bbb9d77d"}
+{"src": "con_8d00bd941e", "type": "HAS_PROTOCOL", "dst": "mon_f00bcd4e3c"}
+{"src": "con_8d00bd941e", "type": "HAS_PROTOCOL", "dst": "mon_5aab597911"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_4bf9930e7a"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_74c281f0ea"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_efe53d477d"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_fe9fb26dc2"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_69bd68b371"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_53b8a24602"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_ea71fe37a1"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_8676c7af25"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_d5b940af8a"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_2b5b8fbd06"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_e07f29382e"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_485411ccb1"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_dcaeb3cf05"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_57fa883541"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_3b5806b38b"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_6e627ee616"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_da1661275b"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_36f3027a49"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_13070b93e4"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_ad76613922"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_b6f01be079"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_506fc93d51"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_ffc6dd5a6d"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_dacf28709a"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_1ec651b717"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_fa55a9ce5a"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_ca9386af51"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_6646b3ed83"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_04c5323bcf"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_305d955680"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_b75574457f"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_895db3ab00"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_5a40102248"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_9e21da04bf"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_12e6699ed7"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_2cdb876ece"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_abe547c6ea"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_5d92958165"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_4dbc39e2af"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_378baa6b04"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_69832f64f8"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_2b7dfd8a15"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_b70fe85013"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_8bc1c87563"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_6638b2f641"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_b558ba4071"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_b476a8a166"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_666cdcf37f"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_4051e628bd"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_efaefbb71b"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_357123b8da"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_a70626e20b"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_cb32f1bfc9"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_75647d8d24"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_53cb9aa110"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_a074cd8967"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_703d2ea918"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_d3cda39e3b"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_3f8aa561d9"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_f88795a41f"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_8fa5788d6a"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_b9493f9f84"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_2e4e727175"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_fccb3a747c"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_947439ec31"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_3c2d6d9757"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_47945385b9"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_babc49662e"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_4ba4756477"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_4f8de693d7"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_da6aae9e5d"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_3dc11b6afc"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_d10a5ca59b"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_44dc295dad"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_d187ddf8d1"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_56cfcc2d29"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_4c5b242517"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_819ce9f120"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_ea4fba5a1a"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_cefbaf1173"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_ca21ea3065"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_0f674621dd"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_2f8b10a205"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_90c6e55a5a"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_6ebd2dc65c"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_43814a94fc"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_29b4f1f816"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_20f22057cb"}
+{"src": "con_8d00bd941e", "type": "RECOMMENDS", "dst": "tre_ed2a232dc5"}
+{"src": "sec_cb5631cfcc", "type": "HAS_FIGURE", "dst": "fig_8bf61bbb8a"}
+{"src": "sec_70f9b6bcba", "type": "HAS_FIGURE", "dst": "fig_2e8dca18d2"}
+{"src": "sec_8e54a83a90", "type": "HAS_FIGURE", "dst": "fig_dca850a60b"}
+{"src": "sec_6094e39635", "type": "HAS_FIGURE", "dst": "fig_a161a6d930"}
+{"src": "sec_bc2b660633", "type": "HAS_FIGURE", "dst": "fig_11d17210d3"}
+{"src": "tes_684d8413ea", "type": "HAS_PROTOCOL", "dst": "mon_2a6d367580"}
+{"src": "llm_DocumentSection_1", "type": "IN_SECTION", "dst": "llm_Recommendation_1", "source_page": 5, "source_quote": "Please cite this report as International Diabetes Federation. IDF Global Clinical Practice Recommendations for Managing Type 2 Diabetes – 2025. https://idf.org/t2d-cpr-2025 Co-chairs: Antonio Ceriell…", "confidence": 1.0}
+{"src": "llm_4", "type": "SCREENING_OPTION", "dst": "llm_6", "source_page": 7, "source_quote": "Nebojsa Lalic (Serbia) Carolyn SP Lam (Singapore) Rayaz A Malik (Qatar) Roopa Mehta (Mexico) Viswanathan Mohan (India) Renan Magalhães Montenegro Junior (Brazil) Ayesha A Motala (South Africa) Peter …", "confidence": 1.0}
+{"src": "llm_8", "type": "TARGETS", "dst": "llm_5", "source_page": 7, "source_quote": "Nebojsa Lalic (Serbia) Carolyn SP Lam (Singapore) Rayaz A Malik (Qatar) Roopa Mehta (Mexico) Viswanathan Mohan (India) Renan Magalhães Montenegro Junior (Brazil) Ayesha A Motala (South Africa) Peter …", "confidence": 1.0}
+{"src": "llm_2", "type": "HAS_TEST", "dst": "llm_4", "source_page": 10, "source_quote": "IDF Global Clinical Practice Recommendations for Managing Type 2 Diabetes – 2025 10 On behalf of the International Diabetes Federation (IDF), it is my great pleasure to present this 2025 edition of t…", "confidence": 1.0}
+{"src": "llm_2", "type": "RECOMMENDS_INTERVENTION", "dst": "llm_5", "source_page": 10, "source_quote": "IDF Global Clinical Practice Recommendations for Managing Type 2 Diabetes – 2025 10 On behalf of the International Diabetes Federation (IDF), it is my great pleasure to present this 2025 edition of t…", "confidence": 1.0}
+{"src": "llm_2", "type": "TARGETS", "dst": "llm_6", "source_page": 10, "source_quote": "IDF Global Clinical Practice Recommendations for Managing Type 2 Diabetes – 2025 10 On behalf of the International Diabetes Federation (IDF), it is my great pleasure to present this 2025 edition of t…", "confidence": 1.0}
+{"src": "llm_DocumentSection_1", "type": "APPLIES_TO", "dst": "llm_Recommendation_1", "source_page": 16, "source_quote": "1. International Diabetes Federation (IDF). IDF Diabetes Atlas, 11th edition. Brussels, Belgium: International Diabetes Federation, 2025. Available from: http://www.diabetesatlas.org. 2. World Health…", "confidence": 1.0}
+{"src": "llm_Recommendation_1", "type": "HAS_CARE_LEVEL", "dst": "llm_CareLevel_1", "source_page": 16, "source_quote": "1. International Diabetes Federation (IDF). IDF Diabetes Atlas, 11th edition. Brussels, Belgium: International Diabetes Federation, 2025. Available from: http://www.diabetesatlas.org. 2. World Health…", "confidence": 1.0}
+{"src": "llm_doc_section_1", "type": "APPLIES_TO", "dst": "llm_idf_guidelines_task_force_1", "source_page": 18, "source_quote": "17 Introduction 3. IDF Clinical Guidelines Task Force. Global guideline for type 2 diabetese. Brussels: International Diabetes Federation, 2005. IDF Clinical Guidelines Task Force. Global guideline f…", "confidence": 1.0}
+{"src": "llm_doc_section_1", "type": "TARGETS", "dst": "llm_idf_working_group_1", "source_page": 18, "source_quote": "17 Introduction 3. IDF Clinical Guidelines Task Force. Global guideline for type 2 diabetese. Brussels: International Diabetes Federation, 2005. IDF Clinical Guidelines Task Force. Global guideline f…", "confidence": 1.0}
+{"src": "llm_5", "type": "TARGETS", "dst": "llm_6", "source_page": 20, "source_quote": "Optimal Care Basic Care Criteria for defining diabetes and intermediate hyperglycaemia WHO criteria ADA criteria Diabetes Fasting plasma glucose (FPG) ≥7.0 mmol/L (126 mg/dL) ≥7.0 mmol/L (126 mg/dL) …", "confidence": 1.0}
+{"src": "llm_7", "type": "APPLIES_TO", "dst": "llm_6", "source_page": 20, "source_quote": "Optimal Care Basic Care Criteria for defining diabetes and intermediate hyperglycaemia WHO criteria ADA criteria Diabetes Fasting plasma glucose (FPG) ≥7.0 mmol/L (126 mg/dL) ≥7.0 mmol/L (126 mg/dL) …", "confidence": 1.0}
+{"src": "llm_2", "type": "APPLIES_TO", "dst": "llm_4", "source_page": 20, "source_quote": "o Globally, there is a high number of people with diabetes, which is predicted to continue to increase; almost one in two people living with diabetes are undiagnosed. o Diabetes can be diagnosed by f…", "confidence": 1.0}
+{"src": "llm_intervention_1", "type": "TARGETS", "dst": "llm_pop_1", "source_page": 21, "source_quote": "In 2024, an estimated 589 million adults aged 20 to 79 were living with diabetes, giving a prevalence of 11.1%. Almost one-in-two (42.8%; 251.7million) adults with diabetes were undiagnosed, with con…", "confidence": 1.0}
+{"src": "llm_2", "type": "TARGETS", "dst": "llm_4", "source_page": 21, "source_quote": "The capacity to detect individuals with undiagnosed T2DM and IH and implement diabetes prevention programmes varies considerably between countries and health services and systems, especially in low- …", "confidence": 1.0}
+{"src": "llm_IDF_DiabetesAtlas", "type": "SCREENING_OPTION", "dst": "llm_IDF_DiabetesAtlas", "source_page": 32, "source_quote": "1. International Diabetes Federation (IDF). IDF Diabetes Atlas. 11th edition. Brussels, Belgium: International Diabetes Federation, 2025. Available from: http://www.diabetesatlas.org. 2. World Health…", "confidence": 1.0}
+{"src": "llm_IDF_DiabetesAtlas", "type": "SCREENING_OPTION", "dst": "llm_Rahim_Flood_Marcus_2023", "source_page": 32, "source_quote": "1. International Diabetes Federation (IDF). IDF Diabetes Atlas. 11th edition. Brussels, Belgium: International Diabetes Federation, 2025. Available from: http://www.diabetesatlas.org. 2. World Health…", "confidence": 1.0}
+{"src": "llm_IDF_DiabetesAtlas", "type": "SCREENING_OPTION", "dst": "llm_ADA_PPC_2025", "source_page": 32, "source_quote": "1. International Diabetes Federation (IDF). IDF Diabetes Atlas. 11th edition. Brussels, Belgium: International Diabetes Federation, 2025. Available from: http://www.diabetesatlas.org. 2. World Health…", "confidence": 1.0}
+{"src": "llm_e001", "type": "APPLIES_TO", "dst": "llm_e004", "source_page": 34, "source_quote": "41. Davidson KW, Barry MJ, et al., US Preventive Services Task Force. Screening for prediabetes and type 2 diabetes: US Preventive Services Task Force Recommendation Statement. JAMA. 2021;326(8):736-…", "confidence": 1.0}
+{"src": "llm_e002", "type": "RECOMMENDS_INTERVENTION", "dst": "llm_e005", "source_page": 34, "source_quote": "41. Davidson KW, Barry MJ, et al., US Preventive Services Task Force. Screening for prediabetes and type 2 diabetes: US Preventive Services Task Force Recommendation Statement. JAMA. 2021;326(8):736-…", "confidence": 1.0}
+{"src": "llm_Population_LMICs", "type": "APPLIES_TO", "dst": "llm_CareLevel_IDF_Guidelines_2025", "source_page": 38, "source_quote": "Approximately 80% of the global diabetes population lives in low-income and middleincome countries (LMICs) where healthcare resources are often limited, which impacts access, availability, and afford…", "confidence": 1.0}
+{"src": "llm_entity_5", "type": "TARGETS", "dst": "llm_entity_6", "source_page": 38, "source_quote": "aim to ensure that it is available throughout their services. However, at present it is not available in many health services. The 2019 periodic WHO country capacity survey on non-communicable diseas…", "confidence": 1.0}
+{"src": "llm_isCGM", "type": "HAS_TEST", "dst": "llm_HbA1c", "source_page": 45, "source_quote": "There are currently limited data on CGM use in people with T2DM. The IMMEDIATE study randomised 116 people with non-insulintreated T2DM to isCGM with diabetes selfmanagement education (DSME) or DSME …", "confidence": 1.0}
+{"src": "llm_isCGM", "type": "SCREENING_OPTION", "dst": "llm_isCGM", "source_page": 45, "source_quote": "There are currently limited data on CGM use in people with T2DM. The IMMEDIATE study randomised 116 people with non-insulintreated T2DM to isCGM with diabetes selfmanagement education (DSME) or DSME …", "confidence": 1.0}
+{"src": "llm_RELIEF", "type": "TARGETS", "dst": "llm_HbA1c", "source_page": 45, "source_quote": "There are currently limited data on CGM use in people with T2DM. The IMMEDIATE study randomised 116 people with non-insulintreated T2DM to isCGM with diabetes selfmanagement education (DSME) or DSME …", "confidence": 1.0}
+{"src": "llm_entity_5", "type": "TARGETS", "dst": "llm_entity_6", "source_page": 46, "source_quote": "1. Holman RR, Paul SK, Bethel MA, et al. 10-year follow-up of intensive glucose control in type 2 diabetes. N Engl J Med. 2008;359(15):1577-1589. 2. Adler AI, Coleman RL, Leal J, et al. Post-trial mo…", "confidence": 1.0}
+{"src": "llm_DocumentSection_1", "type": "SCREENING_OPTION", "dst": "llm_Outcome_1", "source_page": 50, "source_quote": "in relation to all-cause and cardiovascular mortality in patients with type 2 diabetes: A prospective cohort study. Diabetes Care. 2021;44(2):549-555. 63. Raj R, Mishra R, Jha N, et al. Time in range…", "confidence": 1.0}
+{"src": "llm_Outcome_1", "type": "HAS_TEST", "dst": "llm_RiskScore_1", "source_page": 50, "source_quote": "in relation to all-cause and cardiovascular mortality in patients with type 2 diabetes: A prospective cohort study. Diabetes Care. 2021;44(2):549-555. 63. Raj R, Mishra R, Jha N, et al. Time in range…", "confidence": 1.0}
+{"src": "llm_E001", "type": "SCREENING_OPTION", "dst": "llm_E004", "source_page": 51, "source_quote": "51 Chapter 3", "confidence": 1.0}
+{"src": "llm_E005", "type": "SCREENING_FLOW", "dst": "llm_E001", "source_page": 51, "source_quote": "51 Chapter 3", "confidence": 1.0}
+{"src": "llm_DocumentSection_1", "type": "APPLIES_TO", "dst": "llm_Recommendation_1", "source_page": 60, "source_quote": "1. Holman RR, Paul SK, Bethel MA, et al. 10-year follow-up of intensive glucose control in type 2 diabetes. N Engl J Med. 2008;359(15):15771589. 2. Adler AI, Coleman RL, Leal J, et al. Post-trial mon…", "confidence": 1.0}
+{"src": "llm_Recommendation_1", "type": "RECOMMENDS_INTERVENTION", "dst": "llm_Intervention_1", "source_page": 60, "source_quote": "1. Holman RR, Paul SK, Bethel MA, et al. 10-year follow-up of intensive glucose control in type 2 diabetes. N Engl J Med. 2008;359(15):15771589. 2. Adler AI, Coleman RL, Leal J, et al. Post-trial mon…", "confidence": 1.0}
+{"src": "llm_entity_5", "type": "APPLIES_TO", "dst": "llm_entity_6", "source_page": 65, "source_quote": "65 Chapter 4", "confidence": 1.0}
+{"src": "llm_E1", "type": "SCREENING_OPTION", "dst": "llm_E2", "source_page": 66, "source_quote": "Insulins can be described by the method of manufacture and their pharmacokinetic characteristics. Methods of modern-day insulin manufacture Human insulin In the past, insulin was obtained from pig an…", "confidence": 1.0}
+{"src": "llm_DocumentSection_1", "type": "APPLIES_TO", "dst": "llm_Population_2", "source_page": 72, "source_quote": "1. World Health Organization (WHO). Keeping the 100-year-old promise: Making insulin access universal. Available from: https://www. who.int/publications/i/item/9789240039100 [Accessed August 2024]. 2…", "confidence": 1.0}
+{"src": "llm_Recommendation_3", "type": "RECOMMENDS_INTERVENTION", "dst": "llm_Intervention_4", "source_page": 72, "source_quote": "1. World Health Organization (WHO). Keeping the 100-year-old promise: Making insulin access universal. Available from: https://www. who.int/publications/i/item/9789240039100 [Accessed August 2024]. 2…", "confidence": 1.0}
+{"src": "llm_entity_2", "type": "TEST_DEFINES_STAGE", "dst": "llm_entity_5", "source_page": 78, "source_quote": "treatment plan (Table 5.2). Success requires a combination of caring and supportive health professionals, a motivated person, and a flexible programme which uses the range of available options. Treat…", "confidence": 1.0}
+{"src": "llm_entity_2", "type": "TARGETS", "dst": "llm_entity_6", "source_page": 78, "source_quote": "treatment plan (Table 5.2). Success requires a combination of caring and supportive health professionals, a motivated person, and a flexible programme which uses the range of available options. Treat…", "confidence": 1.0}
+{"src": "llm_entity_2", "type": "APPLIES_TO", "dst": "llm_entity_5", "source_page": 78, "source_quote": "Weight control is complex and requires significant health resources. The relationship between weight and T2DM varies considerably across countries and many weight control recommendations have limited…", "confidence": 1.0}
+{"src": "llm_entity_5", "type": "APPLIES_TO", "dst": "llm_entity_2", "source_page": 82, "source_quote": "2 mg, 4 mg, 12 mg, or placebo administered subcutaneously once-weekly for 48 weeks. There was a dose-dependent weight reduction of 8.7%, 16.3%, 21.7% and 24.2% respectively with increasing dose compa…", "confidence": 1.0}
+{"src": "llm_Population_Obesity_and_type_2_diabetes", "type": "APPLIES_TO", "dst": "llm_Recommendation_Applies_to_Obesity_and_type_2_diabetes", "source_page": 84, "source_quote": "1. Obesity and type 2 diabetes: a joint approach to halt the rise. A policy brief by the International Diabetes Federation and the World Obesity Federation. Available from: https://www.idf.org/media/…", "confidence": 1.0}
+{"src": "llm_entity_2", "type": "RECOMMENDS_INTERVENTION", "dst": "llm_entity_5", "source_page": 86, "source_quote": "randomised clinical trial. Lancet Diabetes Endocrinol. 2014;2(10):801-809. 32. Look AHEAD Research Group. Effects of a long-term lifestyle modification programme on peripheral neuropathy in overweigh…", "confidence": 1.0}
+{"src": "llm_2", "type": "SCREENING_RISK_ASSESSMENT", "dst": "llm_5", "source_page": 88, "source_quote": "Optimal Care Basic Care Atherosclerotic Cardiovascular Disease (ASCVD) Screening/risk assessment •\tHistory of ASCVD •\tHigh-risk assessment - Age plus 2 risk factors - CVD risk score Management •\tGlyc…", "confidence": 1.0}
+{"src": "llm_5", "type": "HAS_TEST", "dst": "llm_2", "source_page": 88, "source_quote": "Optimal Care Basic Care Atherosclerotic Cardiovascular Disease (ASCVD) Screening/risk assessment •\tHistory of ASCVD •\tHigh-risk assessment - Age plus 2 risk factors - CVD risk score Management •\tGlyc…", "confidence": 1.0}
+{"src": "llm_DocumentSection_1", "type": "SCREENING_OPTION", "dst": "llm_Population_2", "source_page": 98, "source_quote": "1. Ibrahim M, Ba-Essa EM, Baker J, et al. Cardio-renal-metabolic disease in primary care setting. Diabetes Metab Res Rev. 2024;40(3):e3755. 2. Bello AK, Levin A, Tonelli M, et al. Assessment of globa…", "confidence": 1.0}
+{"src": "llm_Intervention_5", "type": "IMPROVES", "dst": "llm_Outcome_6", "source_page": 98, "source_quote": "1. Ibrahim M, Ba-Essa EM, Baker J, et al. Cardio-renal-metabolic disease in primary care setting. Diabetes Metab Res Rev. 2024;40(3):e3755. 2. Bello AK, Levin A, Tonelli M, et al. Assessment of globa…", "confidence": 1.0}
+{"src": "llm_entity_2", "type": "HAS_TEST", "dst": "llm_entity_5", "source_page": 101, "source_quote": "101 Chapter 7", "confidence": 1.0}
+{"src": "llm_entity_2", "type": "TARGETS", "dst": "llm_entity_8", "source_page": 101, "source_quote": "101 Chapter 7", "confidence": 1.0}
+{"src": "llm_entity_2", "type": "APPLIES_TO", "dst": "llm_entity_9", "source_page": 101, "source_quote": "101 Chapter 7", "confidence": 1.0}
+{"src": "llm_entity_2", "type": "SCREENING_FLOW", "dst": "llm_entity_10", "source_page": 101, "source_quote": "101 Chapter 7", "confidence": 1.0}
+{"src": "llm_entity_2", "type": "HAS_TEST", "dst": "llm_entity_5", "source_page": 102, "source_quote": "- MRE •\tSuspect MASLD in all people with T2DM, especially if overweight or obese; LFTs are abnormal •\tScreen for MASLD-related fibrosis - FIB-4 score - Imaging if FIB-4 result elevated (if available)…", "confidence": 1.0}
+{"src": "llm_entity_2", "type": "RECOMMENDS_INTERVENTION", "dst": "llm_entity_6", "source_page": 102, "source_quote": "- MRE •\tSuspect MASLD in all people with T2DM, especially if overweight or obese; LFTs are abnormal •\tScreen for MASLD-related fibrosis - FIB-4 score - Imaging if FIB-4 result elevated (if available)…", "confidence": 1.0}
+{"src": "llm_2", "type": "APPLIES_TO", "dst": "llm_5", "source_page": 103, "source_quote": "MASLD is an important, common, and increasingly recognised serious comorbidity in people with T2DM and intermediate hyperglycaemia. Identifying and managing MASLD in resource-poor settings present se…", "confidence": 1.0}
+{"src": "llm_MASLD_prevalence_estimate", "type": "TARGETS", "dst": "llm_T2DM_population", "source_page": 104, "source_quote": "The prevalence of MASLD, MASH, and fibrosis in T2DM An estimated 30% of the global general population has MASLD with regional differences ranging from 25% in Western Europe to 44% in Latin America.2 …", "confidence": 1.0}
+{"src": "llm_MASLD_prevalence_estimate", "type": "APPLIES_TO", "dst": "llm_T2DM_population", "source_page": 104, "source_quote": "The prevalence of MASLD, MASH, and fibrosis in T2DM An estimated 30% of the global general population has MASLD with regional differences ranging from 25% in Western Europe to 44% in Latin America.2 …", "confidence": 1.0}

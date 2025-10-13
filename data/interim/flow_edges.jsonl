@@ -1,0 +1,14 @@
+{"page_id": 28, "fig_type": "screening_flow", "from": "Risk factor-based screening", "to": "High risk"}
+{"page_id": 28, "fig_type": "screening_flow", "from": "High risk", "to": "Blood testing (FPG/OGTT/HbA1c)"}
+{"page_id": 28, "fig_type": "screening_flow", "from": "Blood testing (FPG/OGTT/HbA1c)", "to": "Diabetes"}
+{"page_id": 28, "fig_type": "screening_flow", "from": "Blood testing (FPG/OGTT/HbA1c)", "to": "Intermediate hyperglycaemia"}
+{"page_id": 28, "fig_type": "screening_flow", "from": "Blood testing (FPG/OGTT/HbA1c)", "to": "Normal"}
+{"page_id": 28, "fig_type": "screening_flow", "from": "Diabetes", "to": "Diabetes treatment"}
+{"page_id": 28, "fig_type": "screening_flow", "from": "Intermediate hyperglycaemia", "to": "Diabetes prevention programme"}
+{"page_id": 28, "fig_type": "screening_flow", "from": "Normal", "to": "Re-assess periodically"}
+{"page_id": 28, "fig_type": "screening_flow", "from": "Any branch", "to": "Regular monitoring"}
+{"page_id": 69, "fig_type": "insulin_intensification_flow", "from": "Basal insulin ± other oral agents", "to": "Add prandial insulin"}
+{"page_id": 69, "fig_type": "insulin_intensification_flow", "from": "Basal insulin ± other oral agents", "to": "Switch to premixed insulin"}
+{"page_id": 69, "fig_type": "insulin_intensification_flow", "from": "Basal insulin ± other oral agents", "to": "Add GLP-1RA"}
+{"page_id": 69, "fig_type": "insulin_intensification_flow", "from": "Any path (if target not met)", "to": "Multiple daily insulin (MDI) / Basal–bolus"}
+{"page_id": 69, "fig_type": "insulin_intensification_flow", "from": "MDI / Basal–bolus (if target not met)", "to": "Insulin pump"}

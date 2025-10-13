@@ -1,17 +1,5 @@
-{"table_id": "tbl_10_1", "page_id": 10, "method": "pdfplumber.find_tables", "bbox": [-27.0, 793.0, 1217.5520000000001, 878.89], "csv": "tables\\table_10_1.csv"}
-{"table_id": "tbl_10_2", "page_id": 10, "method": "pdfplumber.extract_tables", "bbox": null, "csv": "tables\\table_10_2.csv"}
-{"table_id": "tbl_11_1", "page_id": 11, "method": "pdfplumber.find_tables", "bbox": [-622.276, 793.0, 622.276, 878.89], "csv": "tables\\table_11_1.csv"}
-{"table_id": "tbl_11_2", "page_id": 11, "method": "pdfplumber.extract_tables", "bbox": null, "csv": "tables\\table_11_2.csv"}
-{"table_id": "tbl_14_1", "page_id": 14, "method": "pdfplumber.find_tables", "bbox": [-27.0, 793.0, 1217.5520000000001, 878.89], "csv": "tables\\table_14_1.csv"}
-{"table_id": "tbl_14_2", "page_id": 14, "method": "pdfplumber.extract_tables", "bbox": null, "csv": "tables\\table_14_2.csv"}
-{"table_id": "tbl_15_1", "page_id": 15, "method": "pdfplumber.find_tables", "bbox": [-622.276, 793.0, 622.276, 878.89], "csv": "tables\\table_15_1.csv"}
-{"table_id": "tbl_15_2", "page_id": 15, "method": "pdfplumber.extract_tables", "bbox": null, "csv": "tables\\table_15_2.csv"}
 {"table_id": "tbl_16_1", "page_id": 16, "method": "pdfplumber.find_tables", "bbox": [54.44444444444444, 78.327, 540.7557499999999, 332.327], "csv": "tables\\table_16_1.csv"}
-{"table_id": "tbl_16_2", "page_id": 16, "method": "pdfplumber.find_tables", "bbox": [-27.0, 793.0, 1217.5520000000001, 878.89], "csv": "tables\\table_16_2.csv"}
-{"table_id": "tbl_16_3", "page_id": 16, "method": "pdfplumber.extract_tables", "bbox": null, "csv": "tables\\table_16_3.csv"}
-{"table_id": "tbl_16_4", "page_id": 16, "method": "pdfplumber.extract_tables", "bbox": null, "csv": "tables\\table_16_4.csv"}
-{"table_id": "tbl_17_1", "page_id": 17, "method": "pdfplumber.find_tables", "bbox": [-622.276, 793.0, 622.276, 878.89], "csv": "tables\\table_17_1.csv"}
-{"table_id": "tbl_17_2", "page_id": 17, "method": "pdfplumber.extract_tables", "bbox": null, "csv": "tables\\table_17_2.csv"}
+{"table_id": "tbl_16_2", "page_id": 16, "method": "pdfplumber.extract_tables", "bbox": null, "csv": "tables\\table_16_2.csv"}
 {"table_id": "tbl_19_1", "page_id": 19, "method": "pdfplumber.find_tables", "bbox": [54.77575, 84.54725000000002, 539.27575, 737.3079000000001], "csv": "tables\\table_19_1.csv"}
 {"table_id": "tbl_19_2", "page_id": 19, "method": "pdfplumber.find_tables", "bbox": [154.27579999999992, 114.65015, 530.2755307692306, 372.9821], "csv": "tables\\table_19_2.csv"}
 {"table_id": "tbl_19_3", "page_id": 19, "method": "pdfplumber.extract_tables", "bbox": null, "csv": "tables\\table_19_3.csv"}

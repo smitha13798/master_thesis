@@ -1,2 +1,2 @@
-Run the Cypher in outputs/cypher/verify.cypher inside Neo4j Browser.
-Start with small LIMITs for readable graphs.
+Open Neo4j Browser and run outputs/cypher/verify.cypher.
+Tip: start with small LIMITs; expand once things look correct.

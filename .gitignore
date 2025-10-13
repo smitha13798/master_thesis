@@ -22,12 +22,6 @@ Thumbs.db
 *.ipynb
 
 
-# --- Large binaries (keep out unless using LFS) ---
-*.pdf
-*.png
-*.jpg
-*.jpeg
-
 # --- Neo4j Desktop local files (if any) ---
 *.db
 *.dbf
