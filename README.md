@@ -1,5 +1,88 @@
 # KG Starter for IDF Guidelines (Beginner Friendly)
 
+                         * IDF Guidelines (PDF) *
+                                     |
+                                     v
+                    +----------------+----------------+
+                    |            00_parse_pdf.py      |
+                    |  - pages.jsonl  - sections.jsonl|
+                    |  - chunks.jsonl - captions.jsonl|
+                    |  - meta.json    - raw_text.txt  |
+                    +----------------+----------------+
+                                     |
+             +-----------------------+-----------------------+
+             |                                               |
+             v                                               v
+ +---------------------------+                   +---------------------------+
+ |     01_extract_tables.py  |                   | 02_extract_images_figures |
+ |  -> tables/*.csv          |                   |  -> figures/*.jpeg        |
+ |  -> diagnostic_criteria   |                   |  -> figures.jsonl         |
+ |  -> glycaemic_targets     |                   |  -> index.jsonl           |
+ |  -> monitoring_protocols  |                   +---------------------------+
+ |  -> treatment_recommend.  |
+ +-------------+-------------+
+               |
+               v
+      +--------+--------------------------------------+
+      |           01b_structure_tables.py             |
+      |  -> diagnostic_criteria.jsonl                |
+      |  -> glycaemic_targets.jsonl                  |
+      |  -> monitoring_protocols.jsonl               |
+      |  -> treatment_recommendations.jsonl          |
+      +---------------------------+------------------+
+                                  |
+                                  v
+                 +----------------+----------------+
+                 | 04_rule_extract_targets_...     |
+                 |  (Rule-based KG from tables)    |
+                 |  -> outputs/kg-jsonl/           |
+                 |     - entities.jsonl            |
+                 |     - relations.jsonl           |
+                 +----------------+----------------+
+                                  |
+                                  v
+                 +----------------+----------------+
+                 | 05_llm_extract_relations.py     |
+                 |  (Prose enrichment via LLM/heur.)|
+                 |   --provider ollama              |
+                 |   --model qwen2.5:3b-instruct    |
+                 |  -> llm_entities.jsonl           |
+                 |  -> llm_relations.jsonl          |
+                 +----------------+----------------+
+                                  |
+                                  v
+                 +----------------+----------------+
+                 | 06_normalize_and_dedupe.py      |
+                 |  (merge + aliases + units +     |
+                 |   dedupe + provenance merge)    |
+                 |  -> entities_normalized.jsonl    |
+                 |  -> relations_normalized.jsonl   |
+                 +----------------+----------------+
+                                  |
+                                  v
+                 +----------------+----------------+
+                 |   07_build_kg_jsonl.py          |
+                 |   (validation + final KG)        |
+                 |  -> entities.jsonl               |
+                 |  -> relations.jsonl              |
+                 |  -> reports/07_validation_report |
+                 +----------------+----------------+
+                                  |
+                                  v
+        +-------------------------+--------------------------+
+        |                   08_load_to_neo4j.py              |
+        |  -> outputs/cypher/load_entities.cypher            |
+        |  -> outputs/cypher/load_relations.cypher           |
+        |  (optional --apply: push to Neo4j)                 |
+        +-------------------------+--------------------------+
+                                  |
+                                  v
+        +-------------------------+--------------------------+
+        |               09_verify_and_visualize.py           |
+        |  -> outputs/cypher/verify.cypher                   |
+        |  -> Run queries in Neo4j Browser / Bloom           |
+        +----------------------------------------------------+
+
 This repo walks you through building a **Knowledge Graph (KG)** from a single PDF (the IDF Type 2 Diabetes guidelines). It includes:
 - A minimal **schema**
 - A **layout-aware parser** for sections and tables
