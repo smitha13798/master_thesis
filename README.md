@@ -1,6 +1,6 @@
 # KG Starter for IDF Guidelines (Beginner Friendly)
 
-                         * IDF Guidelines (PDF) *
+                                               * IDF Guidelines (PDF) *
                                      |
                                      v
                     +----------------+----------------+
@@ -82,6 +82,8 @@
         |  -> outputs/cypher/verify.cypher                   |
         |  -> Run queries in Neo4j Browser / Bloom           |
         +----------------------------------------------------+
+
+
 
 This repo walks you through building a **Knowledge Graph (KG)** from a single PDF (the IDF Type 2 Diabetes guidelines). It includes:
 - A minimal **schema**
