@@ -1,0 +1,66 @@
+KG VERIFICATION REPORT
+============================================================
+Total entities:  2503
+Total relations: 3485
+
+Entity types:
+  Population                       737
+  ClinicalCondition                462
+  Drug                             438
+  Recommendation                   330
+  Intervention                     305
+  Table                            139
+  GlycaemicTarget                   46
+  MonitoringProtocol                14
+  TreatmentRecommendation           10
+  Guideline                          8
+  Condition                          5
+  Test                               5
+  Organisation                       4
+
+Relation types:
+  MENTIONED_IN                    1409
+  RECOMMENDED_FOR                  551
+  HAS_RECOMMENDATION               340
+  MANAGES                          272
+  FIRST_LINE_FOR                   173
+  ASSOCIATED_WITH                  157
+  CONTAINS_TABLE                   139
+  CONTRAINDICATED_IN               110
+  SECOND_LINE_FOR                   69
+  USED_WITH                         67
+  REQUIRES_MONITORING               53
+  MEASURED_BY                       46
+  SPECIFIES_TARGET                  32
+  HAS_TARGET                        24
+  DESCRIBES_PROTOCOL                23
+  PUBLISHES                          8
+  EQUIVALENT_TO                      8
+  HAS_PROTOCOL                       4
+
+Organisations:
+  ADA (US)
+  Diabetes Canada (Canada)
+  IDF (Global)
+  NICE (UK)
+
+Cross-guideline EQUIVALENT_TO:
+  ADA                Random PG ≥ 11.1 mmol/L
+  ≡ Diabetes Canada Random PG ≥ 11.1 mmol/L
+  ADA                FPG ≥ 7.0 mmol/L
+  ≡ Diabetes Canada FPG ≥ 7.0 mmol/L
+  ADA                FPG ≥ 7.0 mmol/L
+  ≡ IDF             FPG ≥ 7.0 mmol/L
+  Diabetes Canada    FPG ≥ 7.0 mmol/L
+  ≡ IDF             FPG ≥ 7.0 mmol/L
+  ADA                2h-OGTT ≥ 11.1 mmol/L
+  ≡ Diabetes Canada 2h-OGTT ≥ 11.1 mmol/L
+  ADA                2h-OGTT ≥ 11.1 mmol/L
+  ≡ IDF             2h-OGTT ≥ 11.1 mmol/L
+  Diabetes Canada    2h-OGTT ≥ 11.1 mmol/L
+  ≡ IDF             2h-OGTT ≥ 11.1 mmol/L
+  ADA                FPG < 5.6 mmol/L
+  ≡ IDF             FPG < 5.6 mmol/L
+
+Graph ready for Neo4j ingestion.
+Run 07_load_to_neo4j.py to load.

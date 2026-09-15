@@ -1,0 +1,88 @@
+{
+  "cache_version": "v9.2",
+  "n_docs": 8,
+  "n_succeeded": 8,
+  "n_failed": 0,
+  "documents": [
+    {
+      "doc_id": "ada_26",
+      "organization": "ADA",
+      "source_file": "ADA_26.pdf",
+      "n_chunks": 1832,
+      "n_reco_chunks": 111,
+      "n_table_records": 18973,
+      "out_path": "data\\interim_v9\\ada_26\\chunks_v9.jsonl",
+      "status": "ok"
+    },
+    {
+      "doc_id": "canadadiabetesguidelines_ch3",
+      "organization": "Diabetes Canada",
+      "source_file": "CanadaDiabetesGuidelines_Ch3.pdf",
+      "n_chunks": 30,
+      "n_reco_chunks": 2,
+      "n_table_records": 596,
+      "out_path": "data\\interim_v9\\canadadiabetesguidelines_ch3\\chunks_v9.jsonl",
+      "status": "ok"
+    },
+    {
+      "doc_id": "canadadiabetesguidelines_ch4",
+      "organization": "Diabetes Canada",
+      "source_file": "CanadaDiabetesGuidelines_Ch4.pdf",
+      "n_chunks": 19,
+      "n_reco_chunks": 2,
+      "n_table_records": 2,
+      "out_path": "data\\interim_v9\\canadadiabetesguidelines_ch4\\chunks_v9.jsonl",
+      "status": "ok"
+    },
+    {
+      "doc_id": "canadadiabetesguidelines_ch8",
+      "organization": "Diabetes Canada",
+      "source_file": "CanadaDiabetesGuidelines_Ch8.pdf",
+      "n_chunks": 23,
+      "n_reco_chunks": 5,
+      "n_table_records": 803,
+      "out_path": "data\\interim_v9\\canadadiabetesguidelines_ch8\\chunks_v9.jsonl",
+      "status": "ok"
+    },
+    {
+      "doc_id": "canadadiabetesguidelines_ch9",
+      "organization": "Diabetes Canada",
+      "source_file": "CanadaDiabetesGuidelines_Ch9.pdf",
+      "n_chunks": 35,
+      "n_reco_chunks": 8,
+      "n_table_records": 8,
+      "out_path": "data\\interim_v9\\canadadiabetesguidelines_ch9\\chunks_v9.jsonl",
+      "status": "ok"
+    },
+    {
+      "doc_id": "idf25_t2",
+      "organization": "IDF",
+      "source_file": "IDF25_T2.pdf",
+      "n_chunks": 260,
+      "n_reco_chunks": 3,
+      "n_table_records": 247,
+      "out_path": "data\\interim_v9\\idf25_t2\\chunks_v9.jsonl",
+      "status": "ok"
+    },
+    {
+      "doc_id": "nice_t1",
+      "organization": "NICE",
+      "source_file": "NICE_T1.pdf",
+      "n_chunks": 190,
+      "n_reco_chunks": 100,
+      "n_table_records": 100,
+      "out_path": "data\\interim_v9\\nice_t1\\chunks_v9.jsonl",
+      "status": "ok"
+    },
+    {
+      "doc_id": "nice_t2",
+      "organization": "NICE",
+      "source_file": "NICE_T2.pdf",
+      "n_chunks": 306,
+      "n_reco_chunks": 116,
+      "n_table_records": 116,
+      "out_path": "data\\interim_v9\\nice_t2\\chunks_v9.jsonl",
+      "status": "ok"
+    }
+  ]
+}

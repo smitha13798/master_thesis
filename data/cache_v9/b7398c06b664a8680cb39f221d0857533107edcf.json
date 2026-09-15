@@ -1,0 +1,1 @@
+{"summary": {"doc_id": "nice_t2", "organization": "NICE", "source_file": "NICE_T2.pdf", "n_chunks": 315, "n_reco_chunks": 122, "n_table_records": 122, "out_path": "data\\interim_v9\\nice_t2\\chunks_v9.jsonl", "status": "ok"}}

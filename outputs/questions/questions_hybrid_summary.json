@@ -1,0 +1,31 @@
+{
+  "total_generated": 1689,
+  "passed_validator": 1686,
+  "flagged_validator": 3,
+  "llm_fallbacks": 0,
+  "by_relation": {
+    "FIRST_LINE_FOR": 170,
+    "SECOND_LINE_FOR": 69,
+    "CONTRAINDICATED_IN": 109,
+    "RECOMMENDED_FOR": 546,
+    "HAS_TARGET": 46,
+    "EQUIVALENT_TO": 8,
+    "MANAGES": 265,
+    "USED_WITH": 67,
+    "REQUIRES_MONITORING": 53,
+    "MENTIONED_IN": 200,
+    "ASSOCIATED_WITH": 156
+  },
+  "by_qtype": {
+    "what": 322,
+    "yes_no": 109,
+    "which": 985,
+    "how": 273
+  },
+  "by_method": {
+    "grounded_prompt": 1224,
+    "paraphrase": 200,
+    "vignette": 265
+  },
+  "mcq_generated": 394
+}

@@ -1,0 +1,82 @@
+{
+  "total": 1956,
+  "by_type": {
+    "yes_no": 728,
+    "what": 210,
+    "which": 396,
+    "why": 452,
+    "how": 170
+  },
+  "samples": {
+    "yes_no": [
+      {
+        "id": "q_0001",
+        "question": "Is metformin recommended for people with frailty according to the ADA 2026 Standards of Care?"
+      },
+      {
+        "id": "q_0002",
+        "question": "Is metformin recommended for patients with Heart Failure according to the ADA 2026 Standards of Care?"
+      },
+      {
+        "id": "q_0003",
+        "question": "Is metformin recommended for adults with T2DM according to the ADA 2026 Standards of Care?"
+      }
+    ],
+    "what": [
+      {
+        "id": "q_0009",
+        "question": "What conditions are associated with falls according to the ADA 2026 Standards of Care?"
+      },
+      {
+        "id": "q_0017",
+        "question": "What monitoring is required for patients using metformin according to the ADA 2026 Standards of Care?"
+      },
+      {
+        "id": "q_0024",
+        "question": "What monitoring is required for patients using metformin according to the ADA 2026 Standards of Care?"
+      }
+    ],
+    "which": [
+      {
+        "id": "q_0019",
+        "question": "Which drug is recommended as first-line therapy for people at higher risk of developing cardiovascular disease according to the ADA 2026 Standards of Care?"
+      },
+      {
+        "id": "q_0028",
+        "question": "Which drug is recommended as first-line therapy for adults with type 2 diabetes according to the ADA 2026 Standards of Care?"
+      },
+      {
+        "id": "q_0032",
+        "question": "Which drug is recommended as first-line therapy for adults with type 2 diabetes according to NICE guidelines?"
+      }
+    ],
+    "why": [
+      {
+        "id": "q_0020",
+        "question": "Why is SGLT2 inhibitor recommended as first-line therapy for people at higher risk of developing cardiovascular disease according to the ADA 2026 Standards of Care?"
+      },
+      {
+        "id": "q_0023",
+        "question": "Why is GLP-1 receptor agonist used in the management of cardiovascular outcomes according to the ADA 2026 Standards of Care?"
+      },
+      {
+        "id": "q_0029",
+        "question": "Why is SGLT2 inhibitor recommended as first-line therapy for adults with type 2 diabetes according to the ADA 2026 Standards of Care?"
+      }
+    ],
+    "how": [
+      {
+        "id": "q_0022",
+        "question": "How is cardiovascular outcomes managed pharmacologically according to the ADA 2026 Standards of Care?"
+      },
+      {
+        "id": "q_0041",
+        "question": "How is Chronic Kidney Disease (CKD) managed pharmacologically according to NICE guidelines?"
+      },
+      {
+        "id": "q_0079",
+        "question": "How is people with type 2 diabetes managed pharmacologically according to NICE guidelines?"
+      }
+    ]
+  }
+}
